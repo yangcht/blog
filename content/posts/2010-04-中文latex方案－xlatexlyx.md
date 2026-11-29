@@ -3,6 +3,7 @@ title: 中文LaTeX方案－XeLaTeX+LyX
 date: '2010-04-24T21:20:47+08:00'
 lastmod: '2021-08-19T16:03:28-04:00'
 slug: 中文latex方案－xlatexlyx
+url: /2010/04/中文latex方案－xlatexlyx/
 categories:
 - Linux
 - Note

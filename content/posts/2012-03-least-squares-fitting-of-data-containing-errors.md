@@ -3,6 +3,7 @@ title: Least-Squares Fitting of data containing errors
 date: '2012-03-19T19:25:58+08:00'
 lastmod: '2017-06-27T09:46:36+08:00'
 slug: least-squares-fitting-of-data-containing-errors
+url: /2012/03/least-squares-fitting-of-data-containing-errors/
 categories:
 - Astronomy
 - Note

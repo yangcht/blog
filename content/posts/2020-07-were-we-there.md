@@ -3,6 +3,7 @@ title: Were we there?
 date: '2020-07-04T19:40:03-04:00'
 lastmod: '2021-08-19T00:34:38-04:00'
 slug: were-we-there
+url: /2020/07/were-we-there/
 categories:
 - Astronomy
 tags:

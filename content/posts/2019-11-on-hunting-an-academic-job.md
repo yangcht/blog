@@ -3,6 +3,7 @@ title: On hunting an academic job
 date: '2019-11-13T12:32:53-03:00'
 lastmod: '2021-08-19T17:21:32-04:00'
 slug: on-hunting-an-academic-job
+url: /2019/11/on-hunting-an-academic-job/
 categories:
 - Astronomy
 tags:

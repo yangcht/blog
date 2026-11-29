@@ -3,6 +3,7 @@ title: Julia 101 - 0.1. Least-Square fitting
 date: '2020-07-26T17:51:18-04:00'
 lastmod: '2020-07-26T17:51:18-04:00'
 slug: julia-101-0-1-least-square-fitting
+url: /2020/07/julia-101-0-1-least-square-fitting/
 categories:
 - Coding
 tags:

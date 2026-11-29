@@ -3,6 +3,7 @@ title: une autre année
 date: '2021-05-07T16:53:04-04:00'
 lastmod: '2021-08-08T22:23:05-04:00'
 slug: une-autre-annee
+url: /2021/05/une-autre-annee/
 categories:
 - Feeling
 - Life

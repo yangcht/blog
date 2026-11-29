@@ -3,6 +3,7 @@ title: 初建Journal Club
 date: '2010-11-03T00:28:53+08:00'
 lastmod: '2015-04-27T17:50:02+08:00'
 slug: 初建journal-club
+url: /2010/11/初建journal-club/
 categories:
 - Astronomy
 - Life

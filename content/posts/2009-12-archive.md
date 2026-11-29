@@ -3,6 +3,7 @@ title: 曾经
 date: '2009-12-26T09:42:20+00:00'
 lastmod: '2015-04-27T17:59:47+08:00'
 slug: archive
+url: /2009/12/archive/
 categories:
 - Feeling
 tags:

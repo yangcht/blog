@@ -3,6 +3,7 @@ title: You can Not advance
 date: '2021-08-15T21:22:53-04:00'
 lastmod: '2021-08-15T21:32:40-04:00'
 slug: you-can-not-advance
+url: /2021/08/you-can-not-advance/
 categories:
 - Feeling
 - Poem

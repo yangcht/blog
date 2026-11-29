@@ -3,6 +3,7 @@ title: LyX beamer主题设置的笔记
 date: '2011-01-01T14:30:41+08:00'
 lastmod: '2015-04-27T17:51:16+08:00'
 slug: lyx-beamer主题相关笔记
+url: /2011/01/lyx-beamer主题相关笔记/
 categories:
 - Linux
 - Note

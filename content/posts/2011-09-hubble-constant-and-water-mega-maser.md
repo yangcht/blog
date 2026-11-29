@@ -3,6 +3,7 @@ title: 河外巨水脉泽与哈勃常数的测量
 date: '2011-09-28T00:23:09+08:00'
 lastmod: '2015-04-27T17:39:37+08:00'
 slug: hubble-constant-and-water-mega-maser
+url: /2011/09/hubble-constant-and-water-mega-maser/
 categories:
 - Astronomy
 - Note

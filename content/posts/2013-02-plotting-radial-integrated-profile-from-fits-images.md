@@ -3,6 +3,7 @@ title: Plotting radial integrated profile from FITS images
 date: '2013-02-05T20:35:21+08:00'
 lastmod: '2017-06-27T09:43:16+08:00'
 slug: plotting-radial-integrated-profile-from-fits-images
+url: /2013/02/plotting-radial-integrated-profile-from-fits-images/
 categories:
 - Astronomy
 - Note

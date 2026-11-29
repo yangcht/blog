@@ -1,6 +1,7 @@
 {{- $page := .page }}
 <div class="album-grid" data-album>
   {{- range $i, $p := $page.Params.photos }}
+  {{- if $p.file }}
   {{- with $page.Resources.GetMatch $p.file }}
   {{- $thumb := .Fit "1000x520 webp q76" }}
   <figure class="photo" style="--w: {{ $thumb.Width }}; --h: {{ $thumb.Height }}">
@@ -12,7 +13,8 @@
     {{- end }}
   </figure>
   {{- else }}
-  {{- errorf "album %q: photo %q not found" $page.Title $p.file }}
+  {{- warnf "album %q: photo %q not found, skipped" $page.Title $p.file }}
+  {{- end }}
   {{- end }}
   {{- end }}
 </div>

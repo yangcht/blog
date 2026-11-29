@@ -3,6 +3,7 @@ title: Si un jour, vous êtes très malheureux...
 date: '2018-05-22T18:08:15-04:00'
 lastmod: '2018-09-23T20:42:39-03:00'
 slug: si-un-jour-vous-etes-tres-malheureux
+url: /2018/05/si-un-jour-vous-etes-tres-malheureux/
 categories:
 - Feeling
 - Life

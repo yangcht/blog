@@ -3,6 +3,7 @@ title: In 2020, I rediscovered myself
 date: '2021-01-01T23:47:57-03:00'
 lastmod: '2021-02-02T15:35:17-03:00'
 slug: in-2020-i-rediscovered-myself
+url: /2021/01/in-2020-i-rediscovered-myself/
 categories:
 - Feeling
 - Life

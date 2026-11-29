@@ -3,6 +3,7 @@ title: Notes on preparing a scientific report
 date: '2011-10-08T17:08:41+08:00'
 lastmod: '2017-06-27T09:51:19+08:00'
 slug: notes-on-preparing-a-scientific-report
+url: /2011/10/notes-on-preparing-a-scientific-report/
 categories:
 - Astronomy
 - Note

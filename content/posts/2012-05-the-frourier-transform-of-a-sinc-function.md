@@ -3,6 +3,7 @@ title: Fourier Transform of a Sinc function
 date: '2012-05-07T20:52:15+08:00'
 lastmod: '2021-08-19T16:00:06-04:00'
 slug: the-frourier-transform-of-a-sinc-function
+url: /2012/05/the-frourier-transform-of-a-sinc-function/
 categories:
 - Astronomy
 - Math

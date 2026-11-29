@@ -3,6 +3,7 @@ title: What are you thinking about?
 date: '2016-07-17T20:09:04+02:00'
 lastmod: '2016-07-17T20:11:50+02:00'
 slug: what-are-you-thinking-about
+url: /2016/07/what-are-you-thinking-about/
 categories:
 - Feeling
 - Poem

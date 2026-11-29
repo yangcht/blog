@@ -3,6 +3,7 @@ title: Forwarding port behide a router
 date: '2012-05-02T14:33:43+08:00'
 lastmod: '2017-06-28T12:51:05+08:00'
 slug: how-to-forwarding-port-under-behinde-a-router
+url: /2012/05/how-to-forwarding-port-under-behinde-a-router/
 categories:
 - Astronomy
 - Linux

@@ -3,6 +3,7 @@ title: the distance of our shoulders
 date: '2021-09-14T11:56:53-03:00'
 lastmod: '2021-09-14T11:56:53-03:00'
 slug: the-distance-of-our-shoulders
+url: /2021/09/the-distance-of-our-shoulders/
 categories:
 - Feeling
 - Life

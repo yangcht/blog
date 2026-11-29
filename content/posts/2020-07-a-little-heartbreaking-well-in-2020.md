@@ -3,6 +3,7 @@ title: another little heartbreak in 2020
 date: '2020-07-26T22:28:33-04:00'
 lastmod: '2020-08-02T22:03:48-04:00'
 slug: a-little-heartbreaking-well-in-2020
+url: /2020/07/a-little-heartbreaking-well-in-2020/
 categories:
 - Life
 tags:

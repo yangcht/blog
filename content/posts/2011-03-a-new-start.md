@@ -3,6 +3,7 @@ title: A new start
 date: '2011-03-16T09:17:46+08:00'
 lastmod: '2017-06-27T09:57:20+08:00'
 slug: a-new-start
+url: /2011/03/a-new-start/
 categories:
 - Astronomy
 tags:

@@ -3,6 +3,7 @@ title: 图腾 (totem) 丢失 gstreamer audioconvert 和 viedoscale 问题的解�
 date: '2011-02-22T15:03:17+08:00'
 lastmod: '2015-04-27T17:53:04+08:00'
 slug: totem-“丢失”-gstreamer-audioconvert-和-viedoscale-问题的解决
+url: /2011/02/totem-“丢失”-gstreamer-audioconvert-和-viedoscale-问题的解决/
 categories:
 - Linux
 - Note

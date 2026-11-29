@@ -3,6 +3,7 @@ title: Start to learn Julia
 date: '2016-09-03T14:59:36+02:00'
 lastmod: '2017-06-27T09:38:12+08:00'
 slug: start-to-learn-julia
+url: /2016/09/start-to-learn-julia/
 categories:
 - Astronomy
 tags:

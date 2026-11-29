@@ -3,6 +3,7 @@ title: The story of your lives
 date: '2017-02-14T15:24:00+01:00'
 lastmod: '2017-02-14T15:24:00+01:00'
 slug: the-story-of-your-lives
+url: /2017/02/the-story-of-your-lives/
 categories:
 - Feeling
 - Life

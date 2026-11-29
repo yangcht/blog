@@ -3,6 +3,7 @@ title: Elegy for Dunkirk
 date: '2023-02-16T18:20:11-03:00'
 lastmod: '2023-09-20T11:04:54-03:00'
 slug: elegy-for-dunkirk
+url: /2023/02/elegy-for-dunkirk/
 categories:
 - Feeling
 - Poem

@@ -3,6 +3,7 @@ title: Detachment
 date: '2023-01-24T18:58:45-03:00'
 lastmod: '2023-01-24T19:06:05-03:00'
 slug: detachment
+url: /2023/01/detachment/
 categories:
 - Astronomy
 tags:

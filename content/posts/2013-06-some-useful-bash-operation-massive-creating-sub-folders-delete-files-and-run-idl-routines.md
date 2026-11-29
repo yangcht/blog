@@ -3,6 +3,7 @@ title: 利用BASH脚本运行IDL程序、创建子目录或删除文件
 date: '2013-06-05T15:31:08+08:00'
 lastmod: '2017-06-27T09:41:24+08:00'
 slug: some-useful-bash-operation-massive-creating-sub-folders-delete-files-and-run-idl-routines
+url: /2013/06/some-useful-bash-operation-massive-creating-sub-folders-delete-files-and-run-idl-routines/
 categories:
 - Astronomy
 - Linux

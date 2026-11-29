@@ -3,6 +3,7 @@ title: 关于解决ies4linux安装bug的笔记
 date: '2011-01-22T16:18:37+08:00'
 lastmod: '2015-04-27T17:52:48+08:00'
 slug: 关于解决ies4linux安装bug的笔记
+url: /2011/01/关于解决ies4linux安装bug的笔记/
 categories:
 - Linux
 - Note

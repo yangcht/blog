@@ -3,6 +3,7 @@ title: Notes on PdBI/IRAM data reduction - I. Get Data Ready
 date: '2014-04-14T12:56:35+08:00'
 lastmod: '2017-06-26T21:26:49+08:00'
 slug: notes-on-pdbiiram-data-reduction-i-get-them-ready
+url: /2014/04/notes-on-pdbiiram-data-reduction-i-get-them-ready/
 categories:
 - Astronomy
 - Note

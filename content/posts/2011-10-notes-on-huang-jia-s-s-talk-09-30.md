@@ -3,6 +3,7 @@ title: Notes on Jia-S. Huang's talk
 date: '2011-10-01T16:32:19+08:00'
 lastmod: '2021-08-19T16:01:56-04:00'
 slug: notes-on-huang-jia-s-s-talk-09-30
+url: /2011/10/notes-on-huang-jia-s-s-talk-09-30/
 categories:
 - Astronomy
 - Note

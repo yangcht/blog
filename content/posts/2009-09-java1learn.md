@@ -3,6 +3,7 @@ title: JAVA初学的练习作品
 date: '2009-09-29T00:47:52+08:00'
 lastmod: '2014-08-24T14:00:18+08:00'
 slug: java1learn
+url: /2009/09/java1learn/
 categories:
 - Life
 - Note

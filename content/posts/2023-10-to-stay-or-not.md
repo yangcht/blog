@@ -3,6 +3,7 @@ title: to stay or not
 date: '2023-10-30T17:27:10-03:00'
 lastmod: '2023-10-30T17:32:58-03:00'
 slug: to-stay-or-not
+url: /2023/10/to-stay-or-not/
 categories:
 - Astronomy
 - Feeling

@@ -3,6 +3,7 @@ title: Some feelings on things happened recently
 date: '2011-04-26T22:33:41+08:00'
 lastmod: '2017-06-27T09:59:30+08:00'
 slug: some-feelings-on-things-happened-recently
+url: /2011/04/some-feelings-on-things-happened-recently/
 categories:
 - Astronomy
 - Life

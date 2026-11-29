@@ -3,6 +3,7 @@ title: A digest of arXiv:1112.0285
 date: '2011-12-05T14:52:52+08:00'
 lastmod: '2017-06-27T09:54:20+08:00'
 slug: a-digest-of-the-evolution-of-galaxy-formation
+url: /2011/12/a-digest-of-the-evolution-of-galaxy-formation/
 categories:
 - Astronomy
 - Note

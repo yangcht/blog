@@ -3,6 +3,7 @@ title: Something to keep in mind
 date: '2011-10-19T12:23:42+08:00'
 lastmod: '2017-07-07T13:33:08+08:00'
 slug: something-to-keep-in-mind
+url: /2011/10/something-to-keep-in-mind/
 categories:
 - Astronomy
 - Feeling

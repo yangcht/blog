@@ -3,6 +3,7 @@ title: A personal academic summary of 2018
 date: '2018-12-30T03:03:00-03:00'
 lastmod: '2019-11-24T12:51:02-03:00'
 slug: a-personal-academic-summary-of-2018
+url: /2018/12/a-personal-academic-summary-of-2018/
 categories:
 - Astronomy
 wp_id: 40428

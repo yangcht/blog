@@ -3,6 +3,7 @@ title: A brief review of the cold dust in galaxies near and far
 date: '2012-04-11T11:17:34+08:00'
 lastmod: '2017-06-27T09:46:00+08:00'
 slug: a-brief-review-of-the-dust-in-galaxies-near-and-far
+url: /2012/04/a-brief-review-of-the-dust-in-galaxies-near-and-far/
 categories:
 - Astronomy
 - Note

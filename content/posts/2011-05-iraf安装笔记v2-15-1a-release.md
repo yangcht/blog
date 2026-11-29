@@ -3,6 +3,7 @@ title: IRAF安装笔记 (V2.15.1a Release)
 date: '2011-05-17T22:36:25+08:00'
 lastmod: '2015-04-27T17:42:05+08:00'
 slug: iraf安装笔记v2-15-1a-release
+url: /2011/05/iraf安装笔记v2-15-1a-release/
 categories:
 - Astronomy
 - Linux

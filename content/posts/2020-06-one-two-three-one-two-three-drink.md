@@ -3,6 +3,7 @@ title: One, two, three, one, two, three, drink
 date: '2020-06-19T15:23:57-04:00'
 lastmod: '2021-08-19T00:35:22-04:00'
 slug: one-two-three-one-two-three-drink
+url: /2020/06/one-two-three-one-two-three-drink/
 categories:
 - Feeling
 tags:

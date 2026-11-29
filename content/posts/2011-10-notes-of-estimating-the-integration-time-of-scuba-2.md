@@ -3,6 +3,7 @@ title: Estimating the integration time of SCUBA-2
 date: '2011-10-03T12:45:25+08:00'
 lastmod: '2017-06-27T09:50:28+08:00'
 slug: notes-of-estimating-the-integration-time-of-scuba-2
+url: /2011/10/notes-of-estimating-the-integration-time-of-scuba-2/
 categories:
 - Astronomy
 - Note

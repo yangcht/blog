@@ -3,6 +3,7 @@ title: Filling spectral plot (psym=10) in IDL
 date: '2012-04-24T00:14:20+08:00'
 lastmod: '2020-05-15T17:41:10-04:00'
 slug: how-to-fill-spectral-plot-psym10-in-idl
+url: /2012/04/how-to-fill-spectral-plot-psym10-in-idl/
 categories:
 - Astronomy
 - Note

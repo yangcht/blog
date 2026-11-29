@@ -128,7 +128,9 @@ def run(sql: str, work: Path, site: Path, drafts: Path) -> dict:
 
     for post in (p for p in published if p["post_type"] == "post"):
         slug = decode_slug(post["post_name"]) or post["ID"]
-        fm = {"title": htmllib.unescape(post["post_title"]).strip(), **_dates(post), "slug": slug}
+        # `url` freezes the old WordPress address, so editing the date later never moves the post.
+        fm = {"title": htmllib.unescape(post["post_title"]).strip(), **_dates(post), "slug": slug,
+              "url": post_url(post)}
         for tax, key in (("category", "categories"), ("post_tag", "tags")):
             names = sorted({name for name, _ in terms.get(post["ID"], {}).get(tax, [])})
             for name, tslug in terms.get(post["ID"], {}).get(tax, []):

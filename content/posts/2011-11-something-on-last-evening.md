@@ -3,6 +3,7 @@ title: 昨日记事
 date: '2011-11-10T14:31:05+08:00'
 lastmod: '2015-04-27T17:37:11+08:00'
 slug: something-on-last-evening
+url: /2011/11/something-on-last-evening/
 categories:
 - Feeling
 - Life

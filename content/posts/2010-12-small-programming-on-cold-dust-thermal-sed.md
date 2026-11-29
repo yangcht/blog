@@ -3,6 +3,7 @@ title: 关于冷尘埃SED程序的一些笔记
 date: '2010-12-03T12:00:02+08:00'
 lastmod: '2015-04-27T17:50:12+08:00'
 slug: small-programming-on-cold-dust-thermal-sed
+url: /2010/12/small-programming-on-cold-dust-thermal-sed/
 categories:
 - Astronomy
 - Note

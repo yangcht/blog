@@ -3,6 +3,7 @@ title: Notes on installation of TiRiFiC on MacOS
 date: '2017-08-28T16:27:29+08:00'
 lastmod: '2017-12-09T21:10:29+08:00'
 slug: notes-on-installation-of-tirific
+url: /2017/08/notes-on-installation-of-tirific/
 categories:
 - Astronomy
 tags:

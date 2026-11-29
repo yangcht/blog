@@ -3,6 +3,7 @@ title: Finish second draft and prepare for the exam
 date: '2013-03-19T12:21:56+08:00'
 lastmod: '2019-11-24T13:13:06-03:00'
 slug: finish-second-draft-and-prepare-for-the-exam
+url: /2013/03/finish-second-draft-and-prepare-for-the-exam/
 categories:
 - Astronomy
 - Life

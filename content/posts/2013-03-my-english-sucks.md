@@ -3,6 +3,7 @@ title: My English sucks
 date: '2013-03-28T17:33:25+08:00'
 lastmod: '2019-11-24T13:07:32-03:00'
 slug: my-english-sucks
+url: /2013/03/my-english-sucks/
 categories:
 - Astronomy
 - Life

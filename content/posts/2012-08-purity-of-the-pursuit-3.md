@@ -3,6 +3,7 @@ title: Purity of the Pursuit
 date: '2012-08-26T12:14:31+08:00'
 lastmod: '2019-11-24T13:10:51-03:00'
 slug: purity-of-the-pursuit-3
+url: /2012/08/purity-of-the-pursuit-3/
 categories:
 - Astronomy
 - Feeling

@@ -3,6 +3,7 @@ title: Some notes on dust emission, dust mass, etc
 date: '2011-09-01T16:02:18+08:00'
 lastmod: '2017-06-28T13:00:18+08:00'
 slug: a-note-on-some-calculation-related-to-dust-emission
+url: /2011/09/a-note-on-some-calculation-related-to-dust-emission/
 categories:
 - Astronomy
 - Note

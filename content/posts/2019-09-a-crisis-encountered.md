@@ -3,6 +3,7 @@ title: a crisis encountered
 date: '2019-09-21T15:15:05-03:00'
 lastmod: '2021-08-12T08:37:29-04:00'
 slug: a-crisis-encountered
+url: /2019/09/a-crisis-encountered/
 categories:
 - Feeling
 - Life

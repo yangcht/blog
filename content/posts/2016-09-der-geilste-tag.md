@@ -3,6 +3,7 @@ title: Der geilste Tag
 date: '2016-09-05T23:42:31+02:00'
 lastmod: '2016-09-05T23:42:31+02:00'
 slug: der-geilste-tag
+url: /2016/09/der-geilste-tag/
 categories:
 - Feeling
 - Life

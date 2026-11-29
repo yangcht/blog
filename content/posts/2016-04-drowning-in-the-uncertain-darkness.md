@@ -3,6 +3,7 @@ title: Drowning in the uncertain darkness?
 date: '2016-04-02T17:34:13+02:00'
 lastmod: '2019-11-23T10:08:22-03:00'
 slug: drowning-in-the-uncertain-darkness
+url: /2016/04/drowning-in-the-uncertain-darkness/
 categories:
 - Life
 tags:

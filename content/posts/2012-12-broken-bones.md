@@ -3,6 +3,7 @@ title: 破碎之骨
 date: '2012-12-15T20:55:17+08:00'
 lastmod: '2015-04-27T17:30:51+08:00'
 slug: broken-bones
+url: /2012/12/broken-bones/
 categories:
 - Feeling
 - Life

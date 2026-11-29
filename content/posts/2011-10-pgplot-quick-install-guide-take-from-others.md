@@ -3,6 +3,7 @@ title: pgplot quick install guide
 date: '2011-10-22T15:49:05+08:00'
 lastmod: '2017-06-27T09:53:55+08:00'
 slug: pgplot-quick-install-guide-take-from-others
+url: /2011/10/pgplot-quick-install-guide-take-from-others/
 categories:
 - Astronomy
 - Linux

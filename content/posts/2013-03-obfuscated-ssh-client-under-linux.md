@@ -3,6 +3,7 @@ title: Obfuscated ssh Client under Linux
 date: '2013-03-10T12:21:20+08:00'
 lastmod: '2017-06-27T09:42:51+08:00'
 slug: obfuscated-ssh-client-under-linux
+url: /2013/03/obfuscated-ssh-client-under-linux/
 categories:
 - Astronomy
 - Internet

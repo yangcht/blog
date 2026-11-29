@@ -73,6 +73,7 @@ def test_run_writes_site_and_keeps_drafts_out(tmp_path):
     fm = yaml.safe_load(post.split("---")[1])
     assert fm["title"] == "Hi & bye"
     assert fm["slug"] == "你好"
+    assert fm["url"] == "/2011/01/你好/"
     assert fm["date"] == "2011-01-01T02:00:00+03:00"
     assert fm["wp_id"] == 1 and fm["math"] is True
     assert fm["categories"] == ["Astronomy"] and fm["tags"] == ["E&F", "Submm／mm"]
