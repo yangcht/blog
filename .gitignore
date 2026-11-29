@@ -1,0 +1,11 @@
+/public/
+/resources/_gen/
+/.hugo_build.lock
+/.superpowers/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+node_modules/
+# the global ~/.gitignore_global ignores *.txt; this repo needs them
+!*.txt
