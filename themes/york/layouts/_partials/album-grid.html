@@ -1,0 +1,18 @@
+{{- $page := .page }}
+<div class="album-grid" data-album>
+  {{- range $i, $p := $page.Params.photos }}
+  {{- with $page.Resources.GetMatch $p.file }}
+  {{- $thumb := .Fit "1000x520 webp q76" }}
+  <figure class="photo" style="--w: {{ $thumb.Width }}; --h: {{ $thumb.Height }}">
+    <a class="photo-link" href="{{ .RelPermalink }}" data-width="{{ .Width }}" data-height="{{ .Height }}"{{ with $p.caption }} data-caption="{{ . }}"{{ end }}>
+      <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="{{ or $p.caption (printf "%s · %d" $page.Title (add $i 1)) }}" loading="{{ cond (lt $i 6) "eager" "lazy" }}" decoding="async">
+    </a>
+    {{- with $p.caption }}
+    <figcaption>{{ . }}</figcaption>
+    {{- end }}
+  </figure>
+  {{- else }}
+  {{- errorf "album %q: photo %q not found" $page.Title $p.file }}
+  {{- end }}
+  {{- end }}
+</div>

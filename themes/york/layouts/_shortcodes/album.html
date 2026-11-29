@@ -1,0 +1,8 @@
+{{- /* {{< album "在东京-tokyo" >}} embeds an album's photo grid in a post. */ -}}
+{{- $slug := .Get 0 }}
+{{- .Page.Store.Set "hasAlbum" true }}
+{{- with site.GetPage (printf "%s/%s" site.Params.albumsSection $slug) }}
+{{ partial "album-grid.html" (dict "page" .) }}
+{{- else }}
+{{- errorf "album shortcode: no album %q" $slug }}
+{{- end }}

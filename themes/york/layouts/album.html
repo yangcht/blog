@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{- $photos := .Params.photos }}
+<article class="album" data-pagefind-body>
+  <header class="page-header album-header">
+    {{- with .Parent }}<p class="page-eyebrow"><a href="{{ .RelPermalink }}">← {{ .Title }}</a></p>{{ end }}
+    <h1 class="page-title">{{ .Title }}</h1>
+    <p class="album-meta">
+      {{- with .Params.description }}{{ if not (in $.Title .) }}<span class="album-desc">{{ . }}</span>{{ end }}{{ end }}
+      <span>{{ len $photos }} 张照片 · {{ len $photos }} photos</span>
+      <span>{{ .Date.Format "2006年1月" }}</span>
+    </p>
+  </header>
+  {{ partial "album-grid.html" (dict "page" .) }}
+</article>
+{{- $list := .Parent.Pages.ByWeight }}
+{{- $prev := false }}{{ $next := false }}{{ $found := false }}
+{{- range $list }}{{ if $found }}{{ if not $next }}{{ $next = . }}{{ end }}{{ else if eq .RelPermalink $.RelPermalink }}{{ $found = true }}{{ else }}{{ $prev = . }}{{ end }}{{ end }}
+<nav class="post-nav album-nav" aria-label="其他相册 · Other albums">
+  {{- with $prev }}<a class="post-nav-newer" href="{{ .RelPermalink }}"><span>上一个相册 · Previous album</span>{{ .Title }}</a>{{ end }}
+  {{- with $next }}<a class="post-nav-older" href="{{ .RelPermalink }}"><span>下一个相册 · Next album</span>{{ .Title }}</a>{{ end }}
+</nav>
+{{ end }}

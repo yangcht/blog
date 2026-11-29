@@ -5,6 +5,7 @@ Run: ~/personal_blog/.venv/bin/python -m pytest -q tools/site_tests
 import re
 import subprocess
 from pathlib import Path
+from urllib.parse import unquote
 
 import pytest
 import yaml
@@ -120,3 +121,53 @@ def test_rss_has_only_posts(built):
     rss = (out / "index.xml").read_text(encoding="utf-8")
     links = re.findall(r"<link>([^<]+)</link>", rss)[1:]
     assert links and all(re.search(r"/blog/\d{4}/\d{2}/", l) for l in links)
+
+
+# ── Albums (Task 7) ──────────────────────────────────────────────
+
+def test_albums_index_shows_all_albums(built):
+    soup = page(built, "相册-photos")
+    cards = soup.select(".album-card")
+    assert len(cards) == 13
+    for card in cards:
+        img = card.select_one("img")
+        assert unquote(img["src"]).startswith(BASE + "相册-photos/") and img.get("alt")
+        assert img.get("width") and img.get("height")
+        assert card.select_one(".album-card-title").get_text(strip=True)
+        assert re.search(r"\d+ 张照片", card.get_text())
+    assert cards[0].select_one(".album-card-title").get_text(strip=True) == "在东京 @Tokyo"
+    assert "160" in soup.select_one(".page-header").get_text()
+
+
+def test_album_page_grid_and_captions(built):
+    soup = page(built, "相册-photos/paris")
+    items = soup.select(".album-grid .photo")
+    assert len(items) == 40
+    link = items[0].select_one("a.photo-link")
+    assert unquote(link["href"]).startswith(BASE + "相册-photos/paris/") and link["href"].endswith(".jpg")
+    img = link.select_one("img")
+    assert img["loading"] == "eager" and img["width"] and img["height"]
+    assert items[10].select_one("img")["loading"] == "lazy"
+    assert img["src"].endswith(".webp")
+    captions = [f.get_text(strip=True) for f in soup.select(".album-grid .photo figcaption")]
+    assert len(captions) == 40 and all(captions)
+    assert link["data-caption"] == captions[0]
+    assert any("lightbox" in (s.get("src") or "") for s in soup.find_all("script"))
+
+
+def test_album_without_captions_has_no_empty_captions(built):
+    soup = page(built, "相册-photos/在冰岛-iceland")
+    assert len(soup.select(".album-grid .photo")) == 21
+    assert soup.select(".album-grid figcaption") == []
+
+
+def test_every_album_photo_is_shown(built):
+    out, _ = built
+    total = sum(len(page(built, f"相册-photos/{d.name}").select(".album-grid .photo"))
+                for d in (SITE / "content/相册-photos").iterdir() if d.is_dir())
+    assert total == 160
+
+
+def test_lightbox_only_on_albums(built):
+    soup = page(built, "about-2")
+    assert not any("lightbox" in (s.get("src") or "") for s in soup.find_all("script"))
