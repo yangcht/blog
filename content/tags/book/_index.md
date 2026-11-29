@@ -1,0 +1,4 @@
+---
+title: Book
+slug: book
+---

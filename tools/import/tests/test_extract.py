@@ -33,6 +33,8 @@ def _make_tar(path):
         _add(tar, f"{ROOT}/uploads/2012/05/good.jpg", jpg)
         _add(tar, f"{ROOT}/uploads/2012/05/doc.pdf", b"%PDF-1.4\n%fake\n")
         _add(tar, f"{ROOT}/uploads/2012/05/notes.txt", "笔记 notes\n".encode())
+        _add(tar, f"{ROOT}/uploads/2016/09/key.asc", b"-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nabc\n-----END PGP PUBLIC KEY BLOCK-----\n")
+        _add(tar, f"{ROOT}/uploads/2016/09/other.asc", b"not a key")
         _add(tar, f"{ROOT}/uploads/2012/05/evil.php", b"<?php system($_GET[1]);")
         _add(tar, f"{ROOT}/uploads/2012/05/fake.png", b"<?php echo 1; ?>")
         _add(tar, f"{ROOT}/uploads/2012/05/link.jpg", kind=tarfile.SYMTYPE, target="/etc/passwd")
@@ -61,11 +63,12 @@ def test_extract_filters(tmp_path):
         "uploads/2012/05/doc.pdf",
         "uploads/2012/05/good.jpg",
         "uploads/2012/05/notes.txt",
+        "uploads/2016/09/key.asc",
     ]
     assert (work / "db.sql").read_bytes() == b"-- dump\n"
     assert counts["sql"] == 1
-    assert counts["uploads"] == 3
+    assert counts["uploads"] == 4
     assert counts["gallery"] == 1
-    assert sum(counts["skipped"].values()) == 9
+    assert sum(counts["skipped"].values()) == 10
     assert counts["skipped"]["not-regular-file"] == 1
-    assert counts["skipped"]["content-check-failed"] == 1
+    assert counts["skipped"]["content-check-failed"] == 2

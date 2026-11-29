@@ -1,0 +1,4 @@
+---
+title: LyX
+slug: lyx
+---

@@ -1,0 +1,4 @@
+---
+title: Future
+slug: future
+---

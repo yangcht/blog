@@ -23,7 +23,7 @@ SQL_MEMBER = "eagle/mysql/eagle_wpeagle.sql"
 UPLOAD_RE = re.compile(rf"^{WP}/uploads/(\d{{4}})/(\d{{2}})/([^/]+)$")
 GALLERY_RE = re.compile(rf"^{WP}/gallery/([^/]+)/([^/]+)$")
 IMAGE_EXT = {"jpg", "jpeg", "png", "gif", "webp"}
-UPLOAD_EXT = IMAGE_EXT | {"pdf", "txt"}
+UPLOAD_EXT = IMAGE_EXT | {"pdf", "txt", "asc"}
 GALLERY_EXT = {"jpg", "jpeg", "png"}
 
 
@@ -41,6 +41,8 @@ def _content_ok(ext: str, data: bytes) -> bool:
             return False
     if ext == "pdf":
         return data.startswith(b"%PDF-")
+    if ext == "asc":
+        return data.lstrip().startswith(b"-----BEGIN PGP PUBLIC KEY BLOCK-----")
     if ext == "txt":
         try:
             text = data.decode("utf-8")

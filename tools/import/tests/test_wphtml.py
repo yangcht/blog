@@ -1,4 +1,4 @@
-from wphtml import autop, clean_comment, to_markdown
+from wphtml import autop, clean_comment, has_math, to_markdown
 
 ALBUMS = {"2": "delingha", "24": "在东京-tokyo"}
 
@@ -43,7 +43,19 @@ def test_pre_with_markup_inside_is_stripped_to_text():
 
 def test_math_preserved():
     html = "We know $$\\int_0^1 x\\,dx = \\frac{1}{2}$$ holds."
-    assert md(html) == "We know $$\\int_0^1 x\\,dx = \\frac{1}{2}$$ holds."
+    assert md(html) == "We know\n\n$$\n\\int_0^1 x\\,dx = \\frac{1}{2}\n$$\n\nholds."
+
+
+def test_math_environment_and_line_breaks():
+    html = ("So,<br />\r\n\\begin{equation}\\label{eq:1}<br />\r\na_1 \\\\ b*c &lt; d<br />\r\n"
+            "\\end{equation}<br />\r\nwhen $\\omega &lt; 1$, see Eq.(\\ref{eq:1}).")
+    assert md(html) == (
+        "So,\n\n$$\n\\begin{equation}\\label{eq:1}\na_1 \\\\ b*c < d\n\\end{equation}\n$$\n\n"
+        "when $\\omega < 1$, see Eq.(\\ref{eq:1}).")
+
+
+def test_inline_dollar_math_untouched_by_markdown():
+    assert md("lines of H$_2$O and $\\tt{CLIC/GILDAS}$ ok") == "lines of H$_2$O and $\\tt{CLIC/GILDAS}$ ok"
 
 
 def test_internal_links_rewritten():
@@ -91,3 +103,11 @@ def test_unknown_shortcode_warns():
 def test_clean_comment_strips_tags():
     html = 'Hi <script>alert(1)</script><img src=x onerror=y>\n\n<a href="http://x.org" onclick="z">link</a> <em>ok</em>'
     assert clean_comment(html) == '<p>Hi </p>\n<p><a href="http://x.org" rel="nofollow ugc">link</a> <em>ok</em></p>'
+
+
+def test_has_math():
+    assert has_math("a $$x$$ b")
+    assert has_math("\\begin{equation}x\\end{equation}")
+    assert has_math("water H$_2$O")
+    assert not has_math("<pre>$x$</pre> plain text")
+    assert not has_math("costs 5 dollars")

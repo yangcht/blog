@@ -1,0 +1,4 @@
+---
+title: Graduate
+slug: graduate
+---

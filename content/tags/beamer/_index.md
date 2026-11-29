@@ -1,0 +1,4 @@
+---
+title: beamer
+slug: beamer
+---

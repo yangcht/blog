@@ -1,0 +1,4 @@
+---
+title: Photo
+slug: photo
+---

@@ -1,0 +1,4 @@
+---
+title: Jazz
+slug: jazz
+---

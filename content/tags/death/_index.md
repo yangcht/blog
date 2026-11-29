@@ -1,0 +1,4 @@
+---
+title: Death
+slug: death
+---

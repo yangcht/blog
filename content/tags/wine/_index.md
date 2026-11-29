@@ -1,0 +1,4 @@
+---
+title: wine
+slug: wine
+---

@@ -1,0 +1,4 @@
+---
+title: Latex
+slug: latex
+---

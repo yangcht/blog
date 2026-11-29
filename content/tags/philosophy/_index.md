@@ -1,0 +1,4 @@
+---
+title: philosophy
+slug: philosophy
+---

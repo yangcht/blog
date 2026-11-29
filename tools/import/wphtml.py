@@ -68,6 +68,24 @@ class _Converter(MarkdownConverter):
     convert_audio = _raw
 
 
+MATH_ENV = r"\\begin\{(equation|align|eqnarray|gather|multline)(\*?)\}.*?\\end\{\1\2\}"
+INLINE_MATH = r"(?<![\\$])\$(?![$\s])([^$\n]+?)(?<![\\\s])\$"
+
+
+def has_math(html: str) -> bool:
+    """True if the post uses LaTeX outside code blocks (so the page loads MathJax)."""
+    text = re.sub(r"<pre.*?</pre>", "", html, flags=re.S | re.I)
+    return bool(re.search(r"\$\$", text) or re.search(MATH_ENV, text, re.S) or re.search(INLINE_MATH, text))
+
+
+def _clean_math(tex: str) -> str:
+    """LaTeX as the author typed it: no <br>/<p> from the editor, entities decoded."""
+    tex = re.sub(r"<br\s*/?>[ \t]*\n?", "\n", tex, flags=re.I)
+    tex = re.sub(r"</?p[^>]*>", "\n", tex, flags=re.I)
+    tex = htmllib.unescape(tex).replace("\r\n", "\n")
+    return re.sub(r"\n{2,}", "\n", tex).strip()
+
+
 def _shortcode_attr(value: str) -> str:
     return value.replace("\\", "\\\\").replace('"', '\\"')
 
@@ -99,7 +117,9 @@ def to_markdown(html: str, albums: dict[str, str]) -> tuple[str, list[str]]:
         return block("code", (lang, htmllib.unescape(body).strip("\n")))
 
     text = re.sub(r"<pre([^>]*)>(.*?)</pre>", pre, text, flags=re.S | re.I)
-    text = re.sub(r"\$\$(.+?)\$\$", lambda m: slot("math", htmllib.unescape(m.group(1))), text, flags=re.S)
+    text = re.sub(r"\$\$(.+?)\$\$", lambda m: block("math", _clean_math(m.group(1))), text, flags=re.S)
+    text = re.sub(MATH_ENV, lambda m: block("math", _clean_math(m.group(0))), text, flags=re.S)
+    text = re.sub(INLINE_MATH, lambda m: slot("imath", _clean_math(m.group(1))), text)
     text = SITE_URL.sub(r"\1=\2/", text)
 
     def caption(m):
@@ -142,6 +162,7 @@ def to_markdown(html: str, albums: dict[str, str]) -> tuple[str, list[str]]:
     out = _Converter(heading_style="atx", bullets="*", escape_misc=False,
                      escape_underscores=False).convert(text)
     out = out.replace("  \n ", "  \n")
+    out = re.sub(r"\n\n {1,3}(?=\S)", "\n\n", out)
     out = re.sub(r"[ \t]+\n(?!\S)", "\n", out)
     out = re.sub(r"\n{3,}", "\n\n", out).strip()
 
@@ -154,7 +175,9 @@ def to_markdown(html: str, albums: dict[str, str]) -> tuple[str, list[str]]:
                 fence += "`"
             return f"{fence}{lang}\n{code}\n{fence}"
         if kind == "math":
-            return f"$${value}$$"
+            return f"$$\n{value}\n$$"
+        if kind == "imath":
+            return f"${value}$"
         return value
 
     return re.sub(r"XXSLOT\d+XX", restore, out), warnings

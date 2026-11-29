@@ -1,0 +1,4 @@
+---
+title: paper
+slug: paper
+---
