@@ -1,0 +1,28 @@
+- id: 10
+  parent: 0
+  author: francis
+  date: '2010-04-04T11:48:20+08:00'
+  owner: false
+  content: '<p>此文太甚内涵……</p>
+
+    <p>如果感觉孤单，去找个小姑娘陪你聊聊天吧……</p>'
+- id: 11
+  parent: 10
+  author: directus
+  date: '2010-04-04T22:53:12+08:00'
+  owner: false
+  content: <p>不过，我有女朋友啦。呵呵</p>
+- id: 12
+  parent: 11
+  author: Francis
+  date: '2010-04-05T15:10:26+08:00'
+  owner: false
+  content: '<p>= =!</p>
+
+    <p>羡慕啊～</p>'
+- id: 719
+  parent: 12
+  author: directus
+  date: '2012-02-01T21:04:13+08:00'
+  owner: true
+  content: <p>现在不用羡慕了。寡人又单身了。</p>

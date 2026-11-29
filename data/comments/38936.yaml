@@ -1,0 +1,12 @@
+- id: 813
+  parent: 0
+  author: 快乐中微子
+  date: '2012-08-28T15:45:44+08:00'
+  owner: false
+  content: <p>你每天花多少时间读文章？</p>
+- id: 815
+  parent: 813
+  author: directus
+  date: '2012-08-29T09:41:50+08:00'
+  owner: false
+  content: <p>很少</p>

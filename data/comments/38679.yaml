@@ -1,0 +1,46 @@
+- id: 795
+  parent: 0
+  author: Marvin
+  date: '2012-05-15T20:03:36+08:00'
+  owner: false
+  content: <p>我发现我有很多的流量是从你这里来的~除了豆瓣就是这里了~</p>
+- id: 796
+  parent: 795
+  author: directus
+  date: '2012-05-15T20:07:49+08:00'
+  owner: false
+  content: <p>友链？</p>
+- id: 1631
+  parent: 0
+  author: 赵小舟
+  date: '2014-11-08T18:54:36+08:00'
+  owner: false
+  content: <p>厉害，我已经不会用右手推公式了</p>
+- id: 1632
+  parent: 1631
+  author: directus
+  date: '2014-11-08T19:17:52+08:00'
+  owner: true
+  content: <p>不厉害啊...我也忘光了。</p>
+- id: 1653
+  parent: 0
+  author: Charles Kung
+  date: '2016-06-04T15:19:19+02:00'
+  owner: false
+  content: '<p>Thanks a lot !<br/>
+
+    正好在做这方面的作业<br/>
+
+    学习到了！</p>'
+- id: 1655
+  parent: 0
+  author: Charles Kung
+  date: '2016-06-04T15:58:34+02:00'
+  owner: false
+  content: <p>不过想请教一下w=1(-1)时为什么不讨论啊</p>
+- id: 1656
+  parent: 1655
+  author: Directus
+  date: '2016-06-05T19:59:07+02:00'
+  owner: false
+  content: <p>大概是因为$\int_{-\infty}^{+\infty} {1 \over x} dx$不收敛吧。</p>

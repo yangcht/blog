@@ -1,0 +1,18 @@
+- id: 294
+  parent: 0
+  author: yaleon
+  date: '2009-08-25T18:37:55+08:00'
+  owner: false
+  content: <p>值得做的事情就慢慢做，做很久很久</p>
+- id: 295
+  parent: 294
+  author: directus
+  date: '2009-08-25T23:16:37+08:00'
+  owner: false
+  content: <p>@yaleon 恩。</p>
+- id: 715
+  parent: 294
+  author: directus
+  date: '2012-02-01T16:33:24+08:00'
+  owner: true
+  content: <p>现在看我自己以前写的东西，好烂啊……</p>

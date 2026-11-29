@@ -1,0 +1,142 @@
+- id: 484
+  parent: 0
+  author: Cong
+  date: '2011-05-17T23:54:18+08:00'
+  owner: false
+  content: <p>Csh is the bane of Unix computing experience.</p>
+- id: 487
+  parent: 0
+  author: zhiyu zhang
+  date: '2011-05-18T08:41:37+08:00'
+  owner: false
+  content: '<p>看这里 :) IRAF不同版本的安装不一样的哦.<br/>
+
+    http://159.226.72.238/astrowiki/IRAF</p>
+
+    <p>Mac版本更加容易, 基本上鼠标拖拉操作就行了.</p>'
+- id: 488
+  parent: 487
+  author: directus
+  date: '2011-05-18T09:15:14+08:00'
+  owner: true
+  content: <p>哦，原来astrowiki上面有啊～很有用～多谢。</p>
+- id: 489
+  parent: 484
+  author: directus
+  date: '2011-05-18T09:15:31+08:00'
+  owner: true
+  content: <p>How?</p>
+- id: 590
+  parent: 0
+  author: sarah
+  date: '2011-09-07T15:24:07+08:00'
+  owner: false
+  content: '<p>su - iraf<br/>
+
+    setenv iraf /iraf/iraf<br/>
+
+    exit</p>
+
+    <p>这一步中，如果是ubuntu的话，得先安装tcsh，然后用tcsh才能设置环境变量。</p>'
+- id: 591
+  parent: 590
+  author: directus
+  date: '2011-09-07T15:37:46+08:00'
+  owner: true
+  content: <p>这步其实没有用，我在Astroleaks上已经更新了。</p>
+- id: 736
+  parent: 0
+  author: huavar
+  date: '2012-02-13T23:29:28+08:00'
+  owner: false
+  content: "<p>最后安装完了，输入cl，出现：Warning: no login.cl found in login directory<br/>\n      dataio      images      lists       obsolete    proto       system<br/>\n      dbms        language    noao        plot        softools    utilities</p>\n<p>ecl&gt;<br/>\n这是咋回事啊</p>"
+- id: 737
+  parent: 736
+  author: directus
+  date: '2012-02-14T09:28:32+08:00'
+  owner: true
+  content: '<p>执行<br/>
+
+    mkiraf<br/>
+
+    试试。</p>'
+- id: 1256
+  parent: 0
+  author: linmingquan
+  date: '2013-05-12T14:00:08+08:00'
+  owner: false
+  content: '<p>我在装到这一步时：useradd -s /bin/csh -d  /iraf/iraf/local iraf会出现这样的问题bash: syntax error near unexpected token `&lt;''<br/>
+
+    这个应该如何解决</p>'
+- id: 1258
+  parent: 1256
+  author: directus
+  date: '2013-05-12T14:14:46+08:00'
+  owner: true
+  content: <p>你没装 csh？</p>
+- id: 1260
+  parent: 1258
+  author: linmingquan
+  date: '2013-05-12T18:25:48+08:00'
+  owner: false
+  content: <p>应该不会吧，我的linux系统里面有csh阿。</p>
+- id: 1261
+  parent: 1260
+  author: directus
+  date: '2013-05-12T18:28:01+08:00'
+  owner: true
+  content: '<p>那为什么会提示：bash: syntax error near unexpected token `&lt;'' ?<br/>
+
+    你应该用的是csh而不是bash。</p>'
+- id: 1262
+  parent: 1261
+  author: linmingquan
+  date: '2013-05-12T18:32:57+08:00'
+  owner: false
+  content: <p>是阿，在我的bin下有bash和csh</p>
+- id: 1263
+  parent: 0
+  author: linmingquan
+  date: '2013-05-12T18:36:22+08:00'
+  owner: false
+  content: <p>不知道有没有别的方式联系你，这样子问你比较有效率</p>
+- id: 1264
+  parent: 0
+  author: linmingquan
+  date: '2013-05-12T18:55:17+08:00'
+  owner: false
+  content: <p>我用echo $0查看的时候显示的是bash，应该是没错的，但是那个错误依然存在</p>
+- id: 1265
+  parent: 1264
+  author: directus
+  date: '2013-05-12T19:25:09+08:00'
+  owner: true
+  content: <p>我认为错误出在多出一个 &lt; span &gt; 字符串，我之前的代码可能因为兼容问题，多出了这串东东。你重新拷贝运行试试。</p>
+- id: 1266
+  parent: 0
+  author: linmingquan
+  date: '2013-05-12T20:09:26+08:00'
+  owner: false
+  content: '<p>我执行到这一步su<br/>
+
+    csh /iraf/iraf/unix/hlib/install<br/>
+
+    按了几个enter后出现了这样的错误<br/>
+
+    An error occured during verification. Please take corrective action before rerunning the insatll scipt.不知道这个是怎么回事呢</p>'
+- id: 1267
+  parent: 0
+  author: linmingquan
+  date: '2013-05-12T20:15:14+08:00'
+  owner: false
+  content: '<p>还有它是出现那个错误，但是我另外打开一个终端，然后输入su - iraf<br/>
+
+    后有一个iraf&gt;<br/>
+
+    我输入cl说Command not found</p>'
+- id: 1641
+  parent: 0
+  author: 嘎嘎
+  date: '2015-09-17T12:57:54+02:00'
+  owner: false
+  content: "<p>root@lmm:/iraf/iraf# csh /iraf/iraf/unix/hlib/install<br/>\n程序 'csh' 已包含在下列软件包中：<br/>\n * csh<br/>\n * tcsh<br/>\n请尝试：apt-get install<br/>\n这是什么问题啊，该怎么解决？</p>"

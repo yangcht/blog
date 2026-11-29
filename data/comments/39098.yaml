@@ -1,0 +1,12 @@
+- id: 1387
+  parent: 0
+  author: 我买糕的。
+  date: '2013-09-09T19:31:44+08:00'
+  owner: false
+  content: <p>shadowsocks欢迎你</p>
+- id: 1391
+  parent: 1387
+  author: directus
+  date: '2013-09-11T15:35:04+08:00'
+  owner: true
+  content: <p>嗯。Shadowsocks 很好用～</p>

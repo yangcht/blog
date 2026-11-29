@@ -1,0 +1,14 @@
+- id: 37
+  parent: 0
+  author: astrofanlee
+  date: '2010-08-06T23:56:11+08:00'
+  owner: false
+  content: '<p>Yahoo!<br/>
+
+    站长在这里说啊说啊说啊说，说自己什么也说不出来，结果不还是说了一大堆？这都是些无内容的句子，真搞不清楚你是说了呢，还是没有说。</p>'
+- id: 38
+  parent: 37
+  author: directus
+  date: '2010-08-07T13:03:50+08:00'
+  owner: false
+  content: <p>也许我只是想写些东西……仅此而已吧。</p>

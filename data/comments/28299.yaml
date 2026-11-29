@@ -1,0 +1,12 @@
+- id: 307
+  parent: 0
+  author: 我买糕的。
+  date: '2009-10-07T15:40:34+08:00'
+  owner: false
+  content: <p>可以拉动GDP嗯嗯……其实不全是坏事……</p>
+- id: 334
+  parent: 307
+  author: directus
+  date: '2011-04-08T11:16:20+08:00'
+  owner: false
+  content: <p>确实......</p>

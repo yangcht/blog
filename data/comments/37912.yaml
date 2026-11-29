@@ -1,0 +1,48 @@
+- id: 599
+  parent: 0
+  author: Marvin
+  date: '2011-09-29T01:38:47+08:00'
+  owner: false
+  content: '<p>啊，这个好多观测的东西啊~</p>
+
+    <p>我好像在astroleaks提过这个事情，就是Hubble Equation最后的dark energy的项，如果是一般情况不能写成这样的，能写成文中这个样子的前提是w是常数，可是这个很难保证呢~</p>
+
+    <p>实际上每次用到这个方程，如果w是含时项，就需要再次从Friedmann推导一遍呢。比较常用的一个是CPL参数化，很多人喜欢用这个形式:$\omega=\omega_0+\omega_a(1-a)$，一般$\omega_0+\omega_a=-1$，这样可以跟LCDM现在a=1的情况对应起来~这样导出来的Hubble equation就是含有一个衰减的指数项的~</p>
+
+    <p>啊哦，其他的观测什么的，我都不是很懂啊~当我看到$H_2 O$的时候，小震惊了一下……</p>'
+- id: 600
+  parent: 599
+  author: directus
+  date: '2011-09-29T11:03:10+08:00'
+  owner: false
+  content: <p>soga，我对暗量能一知半解，多谢回复啊，又加深了理解。</p>
+- id: 601
+  parent: 600
+  author: Marvin
+  date: '2011-09-29T12:56:16+08:00'
+  owner: false
+  content: <p>我一直以为巨水脉泽是个星系的名字……看到$H_2 O$很震惊……</p>
+- id: 602
+  parent: 601
+  author: directus
+  date: '2011-09-29T13:04:43+08:00'
+  owner: false
+  content: <p>水脉泽其实比较常见啦……巨水脉泽也不是很稀有。</p>
+- id: 603
+  parent: 602
+  author: Marvin
+  date: '2011-09-30T09:57:19+08:00'
+  owner: false
+  content: <p>哦，对啦，赞新主题~</p>
+- id: 1644
+  parent: 0
+  author: liqi
+  date: '2015-12-02T03:47:19+01:00'
+  owner: false
+  content: <p>为什么图片和公式都看不到啊。。急！！！！</p>
+- id: 1645
+  parent: 1644
+  author: Directus YANG
+  date: '2015-12-02T12:16:20+01:00'
+  owner: true
+  content: <p>我这里显示很正常。你换个网络环境试试？或许只是网速的问题。</p>

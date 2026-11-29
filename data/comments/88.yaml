@@ -1,0 +1,48 @@
+- id: 13
+  parent: 0
+  author: Cong
+  date: '2010-04-26T11:32:07+08:00'
+  owner: false
+  content: <p>不要总是所见即所得，这样下去有一天你会失去对自己眼睛的基本信任 ;)</p>
+- id: 14
+  parent: 13
+  author: directus
+  date: '2010-04-26T11:41:12+08:00'
+  owner: true
+  content: <p>恩。明白了。</p>
+- id: 772
+  parent: 0
+  author: Marvin
+  date: '2012-04-11T21:28:24+08:00'
+  owner: false
+  content: <p>原来你这里有~</p>
+- id: 773
+  parent: 772
+  author: directus
+  date: '2012-04-11T21:31:50+08:00'
+  owner: false
+  content: <p>恩，哈哈～</p>
+- id: 774
+  parent: 773
+  author: Marvin
+  date: '2012-04-11T21:33:08+08:00'
+  owner: false
+  content: <p>可能我第一次就是从你这里看来的~</p>
+- id: 775
+  parent: 774
+  author: directus
+  date: '2012-04-11T21:34:03+08:00'
+  owner: false
+  content: <p>小有成就感的说～</p>
+- id: 780
+  parent: 775
+  author: Marvin
+  date: '2012-04-11T21:47:07+08:00'
+  owner: false
+  content: '<p>大有成就呢~</p>
+
+    <p>要不然我还是停留在CJK上面~<br/>
+
+    我们办公室有个LaTeX挺好的，我算是他的徒弟吧。然后后来他去香港了，我就没老师了……<br/>
+
+    只好自己到处搜罗自己学，然后估计是有一天看到你这个了，然后就不用CJK了~</p>'

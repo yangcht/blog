@@ -1,0 +1,84 @@
+- id: 607
+  parent: 0
+  author: Marvin
+  date: '2011-10-10T12:58:55+08:00'
+  owner: false
+  content: '<p>看专业排名啊~专业排名应该很不一样的~</p>
+
+    <p>我觉得甚至是看方向排名的吧，如果有排名的话……</p>
+
+    <p>有时候发现自己这么努力，却是为了解答一个很没有用的问题，就很无奈……我感觉好的地方和差的地方的差别应该是，好的地方会有好的问题……当然如果足够努力，也可以自己发现好的问题，但是这对于硕士来说，好像有点麻烦……</p>
+
+    <p>祝你好运吧~</p>'
+- id: 608
+  parent: 607
+  author: directus
+  date: '2011-10-10T13:02:51+08:00'
+  owner: false
+  content: '<p>嗯，你说的对。其实这个排名不是最优化的。<br/>
+
+    唉，其实，重点是感慨自己的不努力。<br/>
+
+    也祝你好运。</p>'
+- id: 614
+  parent: 607
+  author: directus
+  date: '2011-10-12T12:33:43+08:00'
+  owner: true
+  content: <p>哈哈，更新了一下语言。</p>
+- id: 620
+  parent: 0
+  author: jacksonray
+  date: '2011-10-18T08:50:04+08:00'
+  owner: false
+  content: <p>这就是围城啊进去的想出去，出去的人想进来~最后其实发现无论在哪里，只要自己尽力做自己就够了。学校排名真的没什么，在什么地方的影响其实也不大，我现在在我这个专业排名全美第四的学校，我也没有觉得有什么特别特别的不同，都是一样的人，也没有觉得周围的人都是天才怎么的，也没有觉得系里的教授都是大神，他们也是很普通普通的人，上课讲错什么的不是常有的程度，而是每节课就要将错几次的程度，做的项目也是很踏实的很简单没有什么花哨的东西。学校环境什么的在怎么样也填补不了自己内心的不足。做好自己手里的事，成功是一样的。</p>
+- id: 621
+  parent: 620
+  author: directus
+  date: '2011-10-18T09:17:43+08:00'
+  owner: true
+  content: '<p>恩，你说的对。关键还看要自己的努力程度。<br/>
+
+    谢谢。</p>'
+- id: 626
+  parent: 621
+  author: jacksonray
+  date: '2011-10-20T09:36:23+08:00'
+  owner: false
+  content: <p>btw 你是TOPP？</p>
+- id: 627
+  parent: 626
+  author: directus
+  date: '2011-10-20T09:38:39+08:00'
+  owner: false
+  content: <p>我不是。Topp姓秦，我姓杨。</p>
+- id: 633
+  parent: 620
+  author: 小心面很烫
+  date: '2011-10-23T19:48:26+08:00'
+  owner: false
+  content: <p>小肚子！</p>
+- id: 634
+  parent: 633
+  author: jacksonray
+  date: '2011-10-25T06:14:23+08:00'
+  owner: false
+  content: <p>.....老奶奶你真是到处都是</p>
+- id: 635
+  parent: 627
+  author: jacksonray
+  date: '2011-10-25T06:26:25+08:00'
+  owner: false
+  content: <p>尴尬了= =~原来你是06级的！。。。。。= =</p>
+- id: 636
+  parent: 634
+  author: directus
+  date: '2011-10-25T08:44:50+08:00'
+  owner: false
+  content: <p>小肚子是啥？</p>
+- id: 637
+  parent: 635
+  author: directus
+  date: '2011-10-25T11:04:56+08:00'
+  owner: true
+  content: <p>我以为你知道呢……不是在西西楼的同一层么。</p>

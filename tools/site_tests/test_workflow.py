@@ -40,3 +40,14 @@ def test_deploys_on_push_to_main_with_pages_permissions():
     assert on["push"]["branches"] == ["main"]
     assert wf["permissions"] == {"contents": "read", "pages": "write", "id-token": "write"}
     assert any("deploy-pages" in s.get("uses", "") for s in wf["jobs"]["deploy"]["steps"])
+
+
+def test_every_site_file_is_committed():
+    # The owner's global gitignore ignores e.g. "comments" and "*.txt"; nothing the build reads may be left out.
+    out = subprocess.run(
+        ["git", "ls-files", "--others", "--ignored", "--exclude-standard", "--",
+         "content", "data", "static", "themes", "layouts", "assets", "hugo.toml", ".pages.yml", ".github", "tools"],
+        cwd=SITE, capture_output=True, text=True, check=True).stdout.split("\n")
+    missing = [f for f in out if f and not f.endswith((".DS_Store", ".pyc")) and "/.pytest_cache/" not in f
+               and not f.startswith(".pytest_cache") and "__pycache__" not in f]
+    assert missing == []

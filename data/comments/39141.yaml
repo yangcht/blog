@@ -1,0 +1,86 @@
+- id: 1135
+  parent: 0
+  author: Cong
+  date: '2013-03-28T17:48:29+08:00'
+  owner: false
+  content: <p>Yes it sucks.  So what?</p>
+- id: 1136
+  parent: 1135
+  author: directus
+  date: '2013-03-28T17:51:05+08:00'
+  owner: true
+  content: <p>so I am going to change your mind, yours and yours...</p>
+- id: 1138
+  parent: 0
+  author: Xing
+  date: '2013-03-29T04:42:04+08:00'
+  owner: false
+  content: <p>I once had a discussion with someone on the logics. It seems western people are familiar with the linear logic, i.e. A-&gt;B-&gt;C-&gt;conclusion, while Chinese are good at synthetic logic, i.e. (A,B,C)-&gt;conclusion, which is difficult for western people to understand.</p>
+- id: 1142
+  parent: 1138
+  author: directus
+  date: '2013-03-29T18:39:17+08:00'
+  owner: false
+  content: <p>Yeah, agree. It's the difference between the Western culture and Chinese.</p>
+- id: 1161
+  parent: 0
+  author: That is a fake email
+  date: '2013-04-01T11:41:21+08:00'
+  owner: false
+  content: '<p>I think your English is fine, based on your blog. The best way to improve your English in your manuscript is to let a professor ( a native English speaker would be better) to review your writing and leave some comments. Reading papers, especially the ones in your reference list will also help. Good luck~</p>
+
+    <p>P.S.</p>
+
+    <p>I was suffering writing my proposal before my pre-lim, too. Well...it''s getting better~</p>'
+- id: 1162
+  parent: 1161
+  author: directus
+  date: '2013-04-01T11:54:17+08:00'
+  owner: true
+  content: '<p>thanks for the advice.</p>
+
+    <p>P.S.<br/>
+
+    I think I know who you are...</p>'
+- id: 1164
+  parent: 1162
+  author: That is a fake email
+  date: '2013-04-01T22:30:37+08:00'
+  owner: false
+  content: <p>That's probably...impossible</p>
+- id: 1165
+  parent: 1164
+  author: directus
+  date: '2013-04-01T22:36:00+08:00'
+  owner: false
+  content: <p>at least, I know you are from MSU.</p>
+- id: 1166
+  parent: 1165
+  author: That is a fake email
+  date: '2013-04-02T00:44:29+08:00'
+  owner: false
+  content: <p>Hmm...you can track visitor's IP, OS, and Web-browser on this thing? Interesting...</p>
+- id: 1170
+  parent: 1136
+  author: Cong
+  date: '2013-04-02T15:06:27+08:00'
+  owner: false
+  content: <p>Life sucks too. And we rock on.</p>
+- id: 1241
+  parent: 0
+  author: karlan
+  date: '2013-05-08T18:52:18+08:00'
+  owner: false
+  content: '<p>Hi there, you may read this, http://book.douban.com/subject/1014914/. Hope it helps.</p>
+
+    <p>I''d like to say that I peronally agree with  your statement (that you really need improve your English).  Several conspicuous grammer errors do exist in this blog, for example,</p>
+
+    <p>after several times revision ( "servel times" should never be combined with a noun)<br/>
+
+    Last Sunday, I just finish (finished)</p>'
+- id: 1244
+  parent: 1241
+  author: directus
+  date: '2013-05-08T19:23:36+08:00'
+  owner: true
+  content: <p>Thank you very much for the recommendation and the comments. The book will be a great help.</p>

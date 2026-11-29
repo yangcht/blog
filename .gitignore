@@ -9,3 +9,5 @@ __pycache__/
 node_modules/
 # the global ~/.gitignore_global ignores *.txt; this repo needs them
 !*.txt
+# the global gitignore ignores anything named "comments"; the old comments are site data
+!/data/comments/

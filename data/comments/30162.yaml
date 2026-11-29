@@ -1,0 +1,26 @@
+- id: 309
+  parent: 0
+  author: 我买糕的。
+  date: '2009-10-07T15:38:45+08:00'
+  owner: false
+  content: <p>最近我也很忧郁的说 - -</p>
+- id: 310
+  parent: 0
+  author: 我买糕的。
+  date: '2009-10-07T15:43:58+08:00'
+  owner: false
+  content: '<p>能做自习喜欢的事情，真不错。嗯</p>
+
+    <p>能追自己喜欢的女生也是幸福的，不过我老栽水T T</p>'
+- id: 336
+  parent: 310
+  author: directus
+  date: '2011-04-08T11:17:15+08:00'
+  owner: false
+  content: <p>你加油吧，春天来了。</p>
+- id: 717
+  parent: 309
+  author: directus
+  date: '2012-02-01T17:38:41+08:00'
+  owner: true
+  content: <p>现在怎么样了？很久都没怎么问过了。</p>

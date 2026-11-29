@@ -1,0 +1,26 @@
+- id: 296
+  parent: 0
+  author: yaleon
+  date: '2009-09-07T13:22:26+08:00'
+  owner: false
+  content: <p>窗户是死的，蜥蜴与人类太远，Ubuntu比较人类，哈哈哈</p>
+- id: 297
+  parent: 0
+  author: directus
+  date: '2009-09-07T18:05:53+08:00'
+  owner: false
+  content: '<p>[Comment ID #12111 Will Be Quoted Here]</p>
+
+    <p>OK, I will try ubuntu now.</p>'
+- id: 298
+  parent: 0
+  author: Larry
+  date: '2009-09-09T21:39:36+08:00'
+  owner: false
+  content: <p>阁下的文采太好了吧！</p>
+- id: 299
+  parent: 298
+  author: directus
+  date: '2009-09-09T21:41:55+08:00'
+  owner: false
+  content: <p>呵呵，你是在德州留学么？</p>

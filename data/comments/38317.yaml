@@ -1,0 +1,44 @@
+- id: 693
+  parent: 0
+  author: Marvin
+  date: '2011-12-05T16:51:00+08:00'
+  owner: false
+  content: <p>galaxy formation是做什么的呢？</p>
+- id: 694
+  parent: 693
+  author: directus
+  date: '2011-12-05T17:08:06+08:00'
+  owner: false
+  content: <p>the study on "how do galaxies form?"</p>
+- id: 696
+  parent: 0
+  author: Marvin
+  date: '2011-12-06T13:09:20+08:00'
+  owner: false
+  content: '<p>I am working on matter perturbation evolution, but my work stops before the perturbation forms a galaxy because that is non-linear.<br/>
+
+    I have no idea how to deal with the nonlinear effect theoretically.</p>'
+- id: 697
+  parent: 696
+  author: directus
+  date: '2011-12-06T13:21:21+08:00'
+  owner: false
+  content: <p>me neither</p>
+- id: 698
+  parent: 697
+  author: Marvin
+  date: '2011-12-06T14:18:13+08:00'
+  owner: false
+  content: <p>:-D</p>
+- id: 699
+  parent: 0
+  author: sherry
+  date: '2011-12-08T14:08:38+08:00'
+  owner: false
+  content: <p>signature</p>
+- id: 700
+  parent: 698
+  author: Cong
+  date: '2011-12-08T21:39:12+08:00'
+  owner: false
+  content: <p>你们的对话好有趣哈哈</p>

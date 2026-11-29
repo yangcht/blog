@@ -1,0 +1,12 @@
+- id: 727
+  parent: 0
+  author: forevercz
+  date: '2012-02-05T16:32:22+08:00'
+  owner: false
+  content: <p>虽然有的地方看不懂，但还是觉得博主的生活充满了色彩。</p>
+- id: 1658
+  parent: 727
+  author: Directus YANG
+  date: '2017-06-27T09:47:29+08:00'
+  owner: true
+  content: <p>Thanks!</p>

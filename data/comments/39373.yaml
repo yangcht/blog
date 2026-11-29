@@ -1,0 +1,18 @@
+- id: 1625
+  parent: 0
+  author: umopporryl-1297
+  date: '2014-03-05T08:10:10+08:00'
+  owner: false
+  content: <p>Teresa Wilson同学就不愁毕业么。。。</p>
+- id: 1626
+  parent: 1625
+  author: directus
+  date: '2014-03-26T15:19:13+08:00'
+  owner: true
+  content: <p>你认识？</p>
+- id: 1627
+  parent: 1626
+  author: umopporryl-1297
+  date: '2014-04-18T12:00:02+08:00'
+  owner: false
+  content: <p>不认识~不在一个学校，全是negative的data往哪里投啊。。。</p>

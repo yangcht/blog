@@ -1,0 +1,26 @@
+- id: 622
+  parent: 0
+  author: francis
+  date: '2011-10-19T12:40:21+08:00'
+  owner: false
+  content: <p>哥高端呀！</p>
+- id: 623
+  parent: 622
+  author: directus
+  date: '2011-10-19T12:43:40+08:00'
+  owner: false
+  content: <p>您又来了……高端啥……没有高端不高端的。</p>
+- id: 624
+  parent: 0
+  author: wz
+  date: '2011-10-20T00:13:35+08:00'
+  owner: false
+  content: '<p>I agree with you about the several advises above.<br/>
+
+    My advice:Do what you like,not what the society want you to do.</p>'
+- id: 625
+  parent: 624
+  author: directus
+  date: '2011-10-20T00:27:16+08:00'
+  owner: true
+  content: <p>Thank you for the advice, I definitely agree with you,</p>

@@ -1,0 +1,12 @@
+- id: 318
+  parent: 0
+  author: 我买糕的。
+  date: '2009-10-12T23:59:14+08:00'
+  owner: false
+  content: <p>班长好。。。</p>
+- id: 718
+  parent: 318
+  author: directus
+  date: '2012-02-01T18:50:36+08:00'
+  owner: true
+  content: <p>你居然看了那么多我的日志，真心感谢。</p>

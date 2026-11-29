@@ -1,0 +1,78 @@
+- id: 441
+  parent: 0
+  author: Marvin
+  date: '2011-05-02T22:30:32+08:00'
+  owner: false
+  content: <p>我从九点跑过来的，读完很有感触啊，所以特地跑来留言了～</p>
+- id: 442
+  parent: 441
+  author: directus
+  date: '2011-05-02T22:44:19+08:00'
+  owner: false
+  content: <p>谢谢光临哈～博客都要落灰了。</p>
+- id: 443
+  parent: 0
+  author: Emma.selectedrandom
+  date: '2011-05-02T23:45:27+08:00'
+  owner: false
+  content: '<p>你要做的 你可以</p>
+
+    <p>不是信，是就是知道，你可以</p>'
+- id: 444
+  parent: 443
+  author: directus
+  date: '2011-05-03T00:34:57+08:00'
+  owner: false
+  content: <p>嗯。</p>
+- id: 453
+  parent: 0
+  author: 我买糕的。
+  date: '2011-05-06T21:06:36+08:00'
+  owner: false
+  content: <p>~~~~你比我文青多了。。。</p>
+- id: 454
+  parent: 453
+  author: directus
+  date: '2011-05-06T21:12:29+08:00'
+  owner: true
+  content: <p>额……我是在为赋新词强说愁～哈哈。</p>
+- id: 466
+  parent: 0
+  author: 茸茸
+  date: '2011-05-12T19:52:06+08:00'
+  owner: false
+  content: '<p>喵，过来叫唤一下。<br/>
+
+    果然是祖国大好青年的文笔。嗯</p>'
+- id: 468
+  parent: 466
+  author: directus
+  date: '2011-05-12T20:47:09+08:00'
+  owner: true
+  content: <p>谢谢光临啊～</p>
+- id: 1646
+  parent: 0
+  author: Ryder
+  date: '2016-02-07T05:49:24+01:00'
+  owner: false
+  content: <p>You are a true fighter!</p>
+- id: 1647
+  parent: 1646
+  author: Directus YANG
+  date: '2016-02-16T23:09:36+01:00'
+  owner: true
+  content: <p>really? how do you tell?</p>
+- id: 1648
+  parent: 1647
+  author: Ryder
+  date: '2016-02-17T05:56:10+01:00'
+  owner: false
+  content: '<p>从小像你一样喜欢天文，长大了却在搞力学相关。你的工作的像是打一场星系对战，我却在水坝混凝土上做应力测试。=D</p>
+
+    <p>祝福你！</p>'
+- id: 1649
+  parent: 1648
+  author: Directus YANG
+  date: '2016-02-21T16:36:03+01:00'
+  owner: true
+  content: <p>谢谢。行行出状元，我觉得你研究的东西也很有意义。</p>

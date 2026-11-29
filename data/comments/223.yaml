@@ -1,0 +1,12 @@
+- id: 69
+  parent: 0
+  author: Cong
+  date: '2010-10-02T10:32:55+08:00'
+  owner: false
+  content: <p>你越来越诺斯替了啊</p>
+- id: 70
+  parent: 69
+  author: directus
+  date: '2010-10-02T11:08:08+08:00'
+  owner: false
+  content: <p>Abraxas.</p>

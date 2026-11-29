@@ -1,0 +1,20 @@
+- id: 352
+  parent: 0
+  author: ChenZhenjie
+  date: '2011-04-14T19:27:09+08:00'
+  owner: false
+  content: '<p>thank you very much<br/>
+
+    这个问题弄了我好久</p>
+
+    <p>还重装了整个gstream</p>
+
+    <p>按你说的一下就解决问题了</p>
+
+    <p>谢谢谢谢谢谢谢谢</p>'
+- id: 353
+  parent: 352
+  author: directus
+  date: '2011-04-14T21:03:16+08:00'
+  owner: true
+  content: <p>客气哈。</p>

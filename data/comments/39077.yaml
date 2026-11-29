@@ -1,0 +1,12 @@
+- id: 998
+  parent: 0
+  author: Marvin
+  date: '2013-02-06T22:19:55+08:00'
+  owner: false
+  content: <p>code 很好看。</p>
+- id: 999
+  parent: 998
+  author: directus
+  date: '2013-02-06T22:21:15+08:00'
+  owner: false
+  content: <p>thx~</p>

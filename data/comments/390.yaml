@@ -1,0 +1,12 @@
+- id: 272
+  parent: 0
+  author: francis
+  date: '2011-03-01T14:29:40+08:00'
+  owner: false
+  content: <p>什么情况 = =</p>
+- id: 273
+  parent: 272
+  author: directus
+  date: '2011-03-02T16:14:19+08:00'
+  owner: false
+  content: <p>其实是很久以前写的。</p>

@@ -1,0 +1,12 @@
+- id: 1633
+  parent: 0
+  author: ping
+  date: '2014-12-08T21:18:44+08:00'
+  owner: false
+  content: <p>作为要离开的人了。。感触颇深</p>
+- id: 1634
+  parent: 1633
+  author: directus
+  date: '2014-12-18T18:43:30+08:00'
+  owner: true
+  content: <p>离开？</p>

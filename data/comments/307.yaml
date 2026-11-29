@@ -1,0 +1,24 @@
+- id: 214
+  parent: 0
+  author: Cong
+  date: '2011-01-01T16:02:18+08:00'
+  owner: false
+  content: <p>果然是个怕单调的人哈。</p>
+- id: 657
+  parent: 0
+  author: Steve_Chu
+  date: '2011-11-19T22:57:44+08:00'
+  owner: false
+  content: <p>Thanks a lot. This article solved my problem.</p>
+- id: 658
+  parent: 657
+  author: directus
+  date: '2011-11-20T14:08:01+08:00'
+  owner: false
+  content: <p>U'r welcome, and thank you for the comment.</p>
+- id: 695
+  parent: 0
+  author: kxguo
+  date: '2011-12-06T11:40:54+08:00'
+  owner: false
+  content: <p>非常感谢</p>

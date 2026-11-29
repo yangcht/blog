@@ -1,0 +1,38 @@
+- id: 21
+  parent: 0
+  author: Cong
+  date: '2010-05-18T18:24:08+08:00'
+  owner: false
+  content: <p>你考虑过玩玩Indico么？</p>
+- id: 22
+  parent: 21
+  author: directus
+  date: '2010-05-19T17:52:41+08:00'
+  owner: false
+  content: <p>没玩过……</p>
+- id: 198
+  parent: 0
+  author: Song Huang
+  date: '2010-12-19T14:53:15+08:00'
+  owner: false
+  content: '<p>google doc没有完全被墙，但是经常性掉链子，搞的我做暑期学校网站的时候异常不爽</p>
+
+    <p>你wordpress用的很棒啊，而且哪个北师大journal club的网站是不是也是你做的，很漂亮</p>'
+- id: 199
+  parent: 198
+  author: directus
+  date: '2010-12-19T15:00:57+08:00'
+  owner: true
+  content: <p>多谢夸奖，其实都是WP实在好用而且强大。</p>
+- id: 652
+  parent: 0
+  author: Dong Dan
+  date: '2011-11-11T23:04:52+08:00'
+  owner: false
+  content: <p>请问当用户提交注册表格后，怎样才能在后台看到他的注册信息呢？ 我刚装了wordpress, 试着做了一个注册表格，要求用户提供EMAIL地址以便他自己接受确认注册的信息，可试了一下并没有收到邮件阿！这块怎么设？多谢！</p>
+- id: 654
+  parent: 652
+  author: directus
+  date: '2011-11-12T09:12:54+08:00'
+  owner: true
+  content: <p>如果我没有记错的话，应该是在跟踪里面。确认信息那个我记不清楚了。你可以去插件的官网看看。</p>

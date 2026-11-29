@@ -1,0 +1,12 @@
+- id: 320
+  parent: 0
+  author: 我买糕的.
+  date: '2009-10-25T00:04:03+08:00'
+  owner: false
+  content: <p>我今天晚上在化学楼玩了两小时游戏...</p>
+- id: 321
+  parent: 320
+  author: directus
+  date: '2009-10-25T00:09:58+08:00'
+  owner: false
+  content: <p>我今晚去听演唱会了~</p>

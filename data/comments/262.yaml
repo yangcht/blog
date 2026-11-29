@@ -1,0 +1,86 @@
+- id: 142
+  parent: 0
+  author: Cong
+  date: '2010-12-03T15:39:17+08:00'
+  owner: false
+  content: <p>什么叫相对误差？我觉得一般表示参数的后验概率不是用的“相对误差”这个概念……</p>
+- id: 144
+  parent: 142
+  author: directus
+  date: '2010-12-03T20:46:27+08:00'
+  owner: false
+  content: <p>我还没有考虑那么多。这个不是严格的“相对误差”，是norm(x’/x-1)的值。</p>
+- id: 145
+  parent: 0
+  author: kuailezhongweizi
+  date: '2010-12-04T00:06:14+08:00'
+  owner: false
+  content: '<p>The extinction efficiency $Q(\lambda)$ is called $\textbf{emissity}$ in $\cite{Hildebrand1983QJRAS..24..267H}$, which is not right.<br/>
+
+    The macroscopic emission coefficient or $\textbf{emissity}$, in local thermodynamic equilibrium, is<br/>
+
+    given by Kirchhoff-Planck relation:</p>'
+- id: 146
+  parent: 145
+  author: directus
+  date: '2010-12-04T00:24:41+08:00'
+  owner: true
+  content: <p>Then what are you trying to say</p>
+- id: 147
+  parent: 0
+  author: kuailezhongweizi
+  date: '2010-12-04T00:40:46+08:00'
+  owner: false
+  content: '<p>, in local thermodynamic equilibrium, is<br/>
+
+    given by Kirchhoff-Planck relation:<br/>
+
+    $J(\nu)= Q(\nu)B(\nu,T)$,</p>'
+- id: 148
+  parent: 147
+  author: kuailezhongweizi
+  date: '2010-12-04T00:45:21+08:00'
+  owner: false
+  content: <p>至少，物理上 emissty 的定义不是Hildebrand1983 所说的。天文上物理量的名称都是自己想咋说咋说。。。</p>
+- id: 149
+  parent: 148
+  author: directus
+  date: '2010-12-04T00:51:09+08:00'
+  owner: true
+  content: <p>不同意。</p>
+- id: 150
+  parent: 149
+  author: kuailezhongweizi
+  date: '2010-12-04T01:02:56+08:00'
+  owner: false
+  content: '<p>An introduction to radiative transfer: methods and applications in astrophysics 第11页。<br/>
+
+    The physics and chemistry of the interstellar medium<br/>
+
+    公式5.32</p>'
+- id: 151
+  parent: 0
+  author: directus
+  date: '2010-12-04T01:52:24+08:00'
+  owner: false
+  content: '<p>Emissivity then, is a fractional representation of the amount of energy from some material vs. the<br/>
+
+    energy that would come from a blackbody at the same temperature.</p>
+
+    <p>这里说的已经很显然了。<br/>
+
+    tes.asu.edu/MARS_SURVEYOR/MGSTES/TES_emissivity.html</p>'
+- id: 152
+  parent: 148
+  author: directus
+  date: '2010-12-04T13:24:25+08:00'
+  owner: false
+  content: <p>在 Rybicki 和 Lightman 合著的 Radiative Process in Astrophysics 教材的第九页，上面清楚的写了：emission coefficient 是你说的那个j.并且国内的教材也叫J发射系数。</p>
+- id: 153
+  parent: 145
+  author: directus
+  date: '2010-12-04T13:36:28+08:00'
+  owner: true
+  content: '<p>维基百科里说：“The emissivity of a material (usually written ε or e) is the relative ability of its surface to emit energy by radiation. It is the ratio of energy radiated by a particular material to energy radiated by a black body at the same temperature. A true black body would have an ε = 1 while any real object would have ε &lt; 1. Emissivity is a dimensionless quantity.”<br/>
+
+    我怀疑严格的物理定义里面，emissivity是没有量纲的量，而天文里面为了吧emission coefficient简称，所以才那么叫。</p>'

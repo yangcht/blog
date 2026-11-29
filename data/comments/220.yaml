@@ -1,0 +1,64 @@
+- id: 62
+  parent: 0
+  author: Pi-Uei Chiang
+  date: '2010-09-22T17:57:50+08:00'
+  owner: false
+  content: <p>姜老师飘过，心头一热，笑而不语。</p>
+- id: 80
+  parent: 0
+  author: directus
+  date: '2010-10-07T13:49:12+08:00'
+  owner: false
+  content: <p>真的是姜老师么...</p>
+- id: 82
+  parent: 0
+  author: Pomelo Lv
+  date: '2010-10-13T19:26:41+08:00'
+  owner: false
+  content: <p>楼上们的对话好搞笑啊==</p>
+- id: 139
+  parent: 0
+  author: directus
+  date: '2010-12-01T19:03:45+08:00'
+  owner: false
+  content: '<p>为什么又会转到天文同学的这里来<br/>
+
+    看来个天文各种纠结了..........</p>'
+- id: 154
+  parent: 0
+  author: zhiyu zhang
+  date: '2010-12-06T01:29:30+08:00'
+  owner: false
+  content: <p>我是高煜老师的博士生, 可以算是你你"将来的"师兄之一. 非常欢迎你到我们组联合培养! 高老师人很和蔼, 也很负责 别有压力. 组里学生交流气氛也不错的, 希望你到我们组来, 千万别有"寄人篱下"的感觉哦.</p>
+- id: 155
+  parent: 154
+  author: directus
+  date: '2010-12-06T07:49:34+08:00'
+  owner: false
+  content: <p>谢谢师兄～</p>
+- id: 156
+  parent: 0
+  author: zhiyu zhang
+  date: '2010-12-06T20:59:00+08:00'
+  owner: false
+  content: '<p>http://sfig.pmo.ac.cn/cgi-bin/mailman/listinfo/sfig<br/>
+
+    我们组的mailing list<br/>
+
+    http://sfig.pmo.ac.cn/astrowiki/<br/>
+
+    我们组的wiki(如果要注册账户的话,需要把账户名email给管理员才能通过)<br/>
+
+    101312999<br/>
+
+    我们组的QQ群(其实远远不限制我们组, 里面大都是和star formation相关的老师同学,大都讨论专业问题)<br/>
+
+    XD<br/>
+
+    you are welcome.</p>'
+- id: 157
+  parent: 156
+  author: directus
+  date: '2010-12-06T22:24:33+08:00'
+  owner: false
+  content: <p>非常感谢～</p>

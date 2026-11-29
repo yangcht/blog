@@ -1,0 +1,12 @@
+- id: 1589
+  parent: 0
+  author: 点儿
+  date: '2013-12-26T01:26:03+08:00'
+  owner: false
+  content: <p>我就说好作吧…哈哈〜</p>
+- id: 1591
+  parent: 1589
+  author: directus
+  date: '2013-12-26T13:07:21+08:00'
+  owner: true
+  content: <p>还用的iPad</p>

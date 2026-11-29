@@ -1,0 +1,12 @@
+- id: 1004
+  parent: 0
+  author: fmajor
+  date: '2013-02-11T22:41:49+08:00'
+  owner: false
+  content: <p>师兄新年快乐～～</p>
+- id: 1005
+  parent: 1004
+  author: directus
+  date: '2013-02-11T22:49:18+08:00'
+  owner: true
+  content: <p>同乐～</p>

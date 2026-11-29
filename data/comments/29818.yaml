@@ -1,0 +1,16 @@
+- id: 308
+  parent: 0
+  author: 我买糕的。
+  date: '2009-10-07T15:43:02+08:00'
+  owner: false
+  content: '<p>自己相信的就是对的。管别人呢……</p>
+
+    <p>话说我要举报沙发- -<br/>
+
+    spam</p>'
+- id: 716
+  parent: 308
+  author: directus
+  date: '2012-02-01T17:32:04+08:00'
+  owner: true
+  content: <p>沙发没有了，哈哈。</p>

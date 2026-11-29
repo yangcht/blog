@@ -1,0 +1,188 @@
+- id: 330
+  parent: 0
+  author: rtfgb
+  date: '2011-04-08T10:22:54+08:00'
+  owner: false
+  content: <p>可读性不高啊，难道就不能记录一些生活里的事吗</p>
+- id: 331
+  parent: 330
+  author: directus
+  date: '2011-04-08T10:28:56+08:00'
+  owner: true
+  content: <p>恩，其实以前写了不少生活中的事情，可以翻看以前的。</p>
+- id: 371
+  parent: 0
+  author: 雨霁
+  date: '2011-04-24T16:19:00+08:00'
+  owner: false
+  content: <p>灰体谱拟合程序有fortran77版 的吗，谢谢！</p>
+- id: 372
+  parent: 371
+  author: directus
+  date: '2011-04-24T16:23:43+08:00'
+  owner: true
+  content: <p>抱歉，我没有写Fortran版本的，目前只有matlab的。</p>
+- id: 536
+  parent: 0
+  author: Cong
+  date: '2011-06-28T23:00:43+08:00'
+  owner: false
+  content: <p>最近大家都各种不更新了.</p>
+- id: 537
+  parent: 536
+  author: directus
+  date: '2011-06-29T08:30:34+08:00'
+  owner: false
+  content: <p>等我到南京再写一篇新的。</p>
+- id: 609
+  parent: 0
+  author: cz
+  date: '2011-10-10T21:47:24+08:00'
+  owner: false
+  content: <p>回踩你！我是一名药学系的学生。</p>
+- id: 610
+  parent: 609
+  author: directus
+  date: '2011-10-10T21:58:29+08:00'
+  owner: true
+  content: <p>回踩？</p>
+- id: 615
+  parent: 0
+  author: cross
+  date: '2011-10-15T01:33:17+08:00'
+  owner: false
+  content: <p>相册不能评论啊</p>
+- id: 616
+  parent: 615
+  author: directus
+  date: '2011-10-15T17:10:28+08:00'
+  owner: true
+  content: <p>恩，没必要开评论啊。</p>
+- id: 647
+  parent: 0
+  author: Diana
+  date: '2011-11-11T00:19:46+08:00'
+  owner: false
+  content: <p>哈哈~~学长光棍节改版啊~~</p>
+- id: 650
+  parent: 647
+  author: directus
+  date: '2011-11-11T09:14:08+08:00'
+  owner: true
+  content: <p>谢谢光临</p>
+- id: 810
+  parent: 0
+  author: wujinnnnn
+  date: '2012-07-05T23:35:29+08:00'
+  owner: false
+  content: <p>标准的技术博（还是纯英的）~！</p>
+- id: 811
+  parent: 0
+  author: eatLei
+  date: '2012-08-08T21:51:41+08:00'
+  owner: false
+  content: <p><b>好厉害的！！！</b><b></b></p>
+- id: 878
+  parent: 810
+  author: yangcht
+  date: '2012-10-28T22:54:49+08:00'
+  owner: false
+  content: <p>谢谢啊～你有博客么？可以加个友链。</p>
+- id: 1002
+  parent: 0
+  author: Cong
+  date: '2013-02-09T23:01:32+08:00'
+  owner: false
+  content: <p>新春快乐!</p>
+- id: 1003
+  parent: 1002
+  author: directus
+  date: '2013-02-09T23:56:45+08:00'
+  owner: false
+  content: <p>同乐同乐！</p>
+- id: 1637
+  parent: 0
+  author: 山东大学天文爱好者协会
+  date: '2015-07-25T16:45:34+02:00'
+  owner: false
+  content: <p>您好，我们是山东大学天文爱好者协会。想和你的网站相互链接！</p>
+- id: 1639
+  parent: 1637
+  author: directus
+  date: '2015-07-28T16:40:06+02:00'
+  owner: true
+  content: <p>好的。没有问题。</p>
+- id: 1640
+  parent: 0
+  author: 山东大学天文爱好者协会
+  date: '2015-08-02T14:30:47+02:00'
+  owner: false
+  content: '<p>hi,抱歉，之前去了很多网站留了言，我们都忘了。。。我们已经把您的链接加上啦。您应该加恢复提醒的功能呀，这样更方便啦。</p>
+
+    <p>另外我个人对天文非常感兴趣，希望以后从事天文研究工作，有问题希望可以寻求指导呀，谢谢！！</p>
+
+    <p>(^_^)</p>'
+- id: 1652
+  parent: 0
+  author: Charles Kung
+  date: '2016-06-04T15:18:06+02:00'
+  owner: false
+  content: '<p>博主最近看上去心情不是很好呀！<br/>
+
+    虽然是被Fourier Transform of a Sinc function带过来的<br/>
+
+    但是觉得博主肯定是个很有意思的人呢！<br/>
+
+    不管怎么样，一定要努力开心的生活下去呀！</p>'
+- id: 1654
+  parent: 1652
+  author: Directus YANG
+  date: '2016-06-04T15:24:51+02:00'
+  owner: true
+  content: <p>谢谢光临～ 嗯。</p>
+- id: 1659
+  parent: 0
+  author: duo
+  date: '2017-08-24T21:21:52+08:00'
+  owner: false
+  content: <p>豆友留～</p>
+- id: 1660
+  parent: 1659
+  author: Directus YANG
+  date: '2017-08-24T21:32:06+08:00'
+  owner: true
+  content: <p>你好～</p>
+- id: 1671
+  parent: 0
+  author: Hai-Cheng Feng
+  date: '2017-11-13T10:06:46+08:00'
+  owner: false
+  content: '<p>我是在astro—IDL群里看到有人分享了一个包含X、Y误差的最小二乘法拟合程序，感觉挺有意思的。<br/>
+
+    进来看了一下你这里面有好多天文使用的链接和小程序。<br/>
+
+    我觉得这个非常适合一些刚进入天文行业的新手看。<br/>
+
+    总有一些师弟师妹问我一些很简单、但是又不得不一次次告诉他们的问题。<br/>
+
+    感觉完全可以把这个博客分享给他们，让他们自己学习。<br/>
+
+    加油！！！</p>'
+- id: 1672
+  parent: 1671
+  author: Directus YANG
+  date: '2017-11-13T10:09:00+08:00'
+  owner: true
+  content: <p>谢谢！那个在群里分享网址的人正是博主本人……</p>
+- id: 2022
+  parent: 0
+  author: 绿
+  date: '2023-04-23T22:58:12-04:00'
+  owner: false
+  content: <p>在博主的言词里察觉到宇宙学与哲学之间隐秘的联系，感性理性交织的丰感，兴许未来能够相识</p>
+- id: 2164
+  parent: 2022
+  author: starwave
+  date: '2023-09-19T08:27:23-03:00'
+  owner: true
+  content: <p>可以留下你的联系方式。</p>

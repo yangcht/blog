@@ -1,0 +1,12 @@
+- id: 1623
+  parent: 0
+  author: kxguo
+  date: '2014-02-26T04:03:42+08:00'
+  owner: false
+  content: <p>这还真是写了不少……赞</p>
+- id: 1624
+  parent: 1623
+  author: directus
+  date: '2014-02-27T09:10:58+08:00'
+  owner: true
+  content: <p>哈哈～ 政治课作业嘛～</p>

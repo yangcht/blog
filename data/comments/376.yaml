@@ -1,0 +1,12 @@
+- id: 238
+  parent: 0
+  author: francis
+  date: '2011-01-22T17:28:52+08:00'
+  owner: false
+  content: <p>哥，你太有才了啊～</p>
+- id: 239
+  parent: 238
+  author: directus
+  date: '2011-01-22T17:42:30+08:00'
+  owner: false
+  content: <p>额……我完全是看别人的做法的……</p>

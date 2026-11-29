@@ -1,0 +1,48 @@
+- id: 49
+  parent: 0
+  author: francis
+  date: '2010-09-02T22:12:27+08:00'
+  owner: false
+  content: <p>高端啊，这玩意儿需要邀请么？下次不知道能不能加上我啊～</p>
+- id: 50
+  parent: 0
+  author: directus
+  date: '2010-09-02T23:08:46+08:00'
+  owner: false
+  content: '<p>需要注册，报告需要申请吧。<br/>
+
+    欢迎你啊，找个搞天文的，然后你可以以家属身份参加。</p>'
+- id: 55
+  parent: 0
+  author: Crimson
+  date: '2010-09-14T17:48:22+08:00'
+  owner: false
+  content: <p>高科技东西。。。不懂。。。</p>
+- id: 56
+  parent: 0
+  author: luly
+  date: '2010-09-15T19:59:29+08:00'
+  owner: false
+  content: '<p>哇！！你见到彭秋和老爷爷了！！！羡慕啊！！去年在石林的时候，爬个好高的石头山，他都比我爬的快。。。惭愧了。。。<br/>
+
+    好喜欢好喜欢他老人家！！！<br/>
+
+    希望他一直都能身体健康长命百岁</p>'
+- id: 57
+  parent: 56
+  author: directus
+  date: '2010-09-15T20:09:15+08:00'
+  owner: true
+  content: <p>对啊，他身体很好啊。</p>
+- id: 59
+  parent: 50
+  author: francis
+  date: '2010-09-21T21:54:47+08:00'
+  owner: false
+  content: <p>哥，你不要这样鄙视我嘛 = =#</p>
+- id: 60
+  parent: 59
+  author: directus
+  date: '2010-09-21T22:23:01+08:00'
+  owner: false
+  content: <p>没鄙视啊……你在IT界应该很牛吧～</p>

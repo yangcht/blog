@@ -1,0 +1,12 @@
+- id: 34
+  parent: 0
+  author: xygao
+  date: '2010-06-28T23:58:27+08:00'
+  owner: false
+  content: <p>呃，原来Christian也来了，很有中国缘的德国佬～</p>
+- id: 338
+  parent: 34
+  author: directus
+  date: '2011-04-08T11:19:47+08:00'
+  owner: true
+  content: <p>恩，当时还问了他几个问题。</p>

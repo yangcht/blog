@@ -1,0 +1,28 @@
+- id: 784
+  parent: 0
+  author: Marvin
+  date: '2012-04-24T00:20:47+08:00'
+  owner: false
+  content: <p>其实我一直不知道什么是IDL……</p>
+- id: 785
+  parent: 784
+  author: directus
+  date: '2012-04-24T00:28:31+08:00'
+  owner: false
+  content: <p>IDL是一种交互式的编程语言？我也不懂，才开始用。</p>
+- id: 786
+  parent: 0
+  author: Xing
+  date: '2012-04-24T02:51:28+08:00'
+  owner: false
+  content: '<p>用IDL的纷纷学习python，为什么你倒着来<br/>
+
+    这用python能实现吗？</p>'
+- id: 787
+  parent: 786
+  author: directus
+  date: '2012-04-24T09:18:29+08:00'
+  owner: true
+  content: '<p>没试过画谱线，应该也是需要重新算出那个hist状的函数，然后再填充吧～<br/>
+
+    因为我连IDL还不熟悉呢，起码要先熟悉IDL吧。</p>'
