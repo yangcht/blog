@@ -1,0 +1,14 @@
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']],
+    processEnvironments: true,
+    processRefs: true,
+    tags: 'ams',
+    macros: { AA: '\\text{Å}' }
+  },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script id="MathJax-script" async src="{{ site.Params.mathjax }}"></script>

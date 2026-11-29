@@ -1,0 +1,13 @@
+{{- with .Params.wp_id }}{{ with index hugo.Data.comments (string .) }}
+{{- $all := . }}
+{{- $ids := slice }}{{ range $all }}{{ $ids = $ids | append .id }}{{ end }}
+<section class="comments" id="comments" data-pagefind-ignore>
+  <h2 class="comments-title">{{ len $all }} 条评论 · {{ len $all }} {{ cond (eq (len $all) 1) "Comment" "Comments" }}</h2>
+  <ol class="comment-list">
+    {{- range $all }}
+    {{- if or (eq .parent 0) (not (in $ids .parent)) }}{{ partial "comment.html" (dict "c" . "all" $all) }}{{ end }}
+    {{- end }}
+  </ol>
+  <p class="comments-closed">评论已关闭 · Comments are closed.</p>
+</section>
+{{- end }}{{ end }}

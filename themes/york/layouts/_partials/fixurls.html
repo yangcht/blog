@@ -1,0 +1,9 @@
+{{- /* Prefix root-relative links in content (e.g. /wp-content/…) with the site's base path. */ -}}
+{{- $html := string . -}}
+{{- $base := "" | relURL -}}
+{{- if ne $base "/" -}}
+  {{- $html = replace $html (printf `="%s` $base) `="@@BASE@@` -}}
+  {{- $html = replaceRE `(href|src|poster)="/([^/])` (printf `$1="%s$2` $base) $html -}}
+  {{- $html = replace $html `="@@BASE@@` (printf `="%s` $base) -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}

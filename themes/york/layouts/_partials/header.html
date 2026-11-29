@@ -1,0 +1,29 @@
+<header class="site-header">
+  <div class="brand">
+    <a class="site-title" href="{{ "" | relURL }}">{{ site.Title }}</a>
+    <span class="site-tagline">{{ site.Params.tagline }}</span>
+  </div>
+  <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="打开菜单 · Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="site-menu" class="menu-overlay" aria-label="主菜单 · Main menu">
+    <button class="menu-close" type="button" aria-label="关闭菜单 · Close menu">&times;</button>
+    <ul class="menu">
+      {{- $current := . }}
+      {{- range site.Menus.main }}
+      {{- $url := .URL }}
+      {{- if not (or (hasPrefix $url "http") (hasPrefix $url "/")) }}{{ $url = $url | relURL }}{{ end }}
+      <li{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} class="current"{{ end }}>
+        <a href="{{ $url }}"{{ if hasPrefix $url "http" }} rel="me noopener"{{ end }}>{{ .Name }}</a>
+        {{- if eq .Identifier "albums" }}{{ with site.GetPage site.Params.albumsSection }}
+        <ul class="submenu">
+          {{- range .Pages.ByWeight }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{- end }}
+        </ul>
+        {{- end }}{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>

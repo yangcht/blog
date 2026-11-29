@@ -1,0 +1,6 @@
+{{ define "main" }}
+<header class="page-header"><h1 class="page-title">{{ .Title }}</h1></header>
+{{ $pager := .Paginate .RegularPages.ByDate.Reverse }}
+{{ partial "post-list.html" (dict "pages" $pager.Pages "ctx" .) }}
+{{ partial "pagination.html" $pager }}
+{{ end }}

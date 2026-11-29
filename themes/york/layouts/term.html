@@ -1,0 +1,11 @@
+{{ define "main" }}
+<header class="page-header">
+  <p class="page-eyebrow">{{ if eq .Data.Plural "categories" }}分类 · Category{{ else }}标签 · Tag{{ end }}</p>
+  <h1 class="page-title">{{ .Title }}</h1>
+</header>
+<ul class="post-index">
+  {{ range .Pages.ByDate.Reverse }}
+  <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}

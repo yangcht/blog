@@ -1,0 +1,6 @@
+{{- $menu := resources.Get "js/menu.js" | minify | fingerprint }}
+<script src="{{ $menu.RelPermalink }}" integrity="{{ $menu.Data.Integrity }}" defer></script>
+{{- if eq .Layout "album" }}{{ with resources.Get "js/lightbox.js" }}{{ $lb := . | minify | fingerprint }}
+<script src="{{ $lb.RelPermalink }}" integrity="{{ $lb.Data.Integrity }}" defer></script>
+{{- end }}{{ end }}
+{{- if or .Params.math (.Store.Get "hasMath") }}{{ partial "math.html" . }}{{ end }}

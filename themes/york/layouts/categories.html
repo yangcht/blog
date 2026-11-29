@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-header"><h1 class="post-title">{{ .Title }}</h1></header>
+  <section class="terms">
+    <h2>分类 · Categories</h2>
+    <ul class="term-list">
+      {{ range site.Taxonomies.categories.ByCount }}
+      <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span class="count">{{ .Count }}</span></li>
+      {{ end }}
+    </ul>
+    <h2>标签 · Tags</h2>
+    <p class="tag-cloud">
+      {{ range site.Taxonomies.tags.Alphabetical }}
+      <a class="w{{ math.Min 4 .Count }}" href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+      {{ end }}
+    </p>
+  </section>
+</article>
+{{ end }}

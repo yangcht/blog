@@ -1,0 +1,21 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-header"><h1 class="post-title">{{ .Title }}</h1></header>
+  <link rel="stylesheet" href="{{ "pagefind/pagefind-ui.css" | relURL }}">
+  <div id="search" class="search"></div>
+  <noscript><p>搜索需要 JavaScript · Search needs JavaScript.</p></noscript>
+  <script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (!window.PagefindUI) {
+        document.getElementById('search').textContent = '搜索索引只在发布的网站上可用 · The search index is only available on the published site.';
+        return;
+      }
+      new PagefindUI({
+        element: '#search', baseUrl: {{ "" | relURL }}, showSubResults: true, showImages: false,
+        translations: { placeholder: '搜索文章 · Search posts', zero_results: '没有找到 “[SEARCH_TERM]” · No results for “[SEARCH_TERM]”' }
+      });
+    });
+  </script>
+</article>
+{{ end }}

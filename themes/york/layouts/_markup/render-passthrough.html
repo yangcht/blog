@@ -1,0 +1,10 @@
+{{- .Page.Store.Set "hasMath" true -}}
+{{- if eq .Type "block" -}}
+  {{- if hasPrefix (strings.TrimSpace .Inner) "\\begin" -}}
+<div class="math-display">{{ .Inner }}</div>
+  {{- else -}}
+<div class="math-display">\[{{ .Inner }}\]</div>
+  {{- end -}}
+{{- else -}}
+<span class="math-inline">\({{ .Inner }}\)</span>
+{{- end -}}

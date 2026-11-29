@@ -1,0 +1,104 @@
+# Rhapsody of the Universe · 苍宇遐思
+# baseURL is replaced at build time by GitHub Pages (see .github/workflows/deploy.yml).
+baseURL = "https://www.cyang.pro/blog/"
+locale = "zh-CN"
+title = "Rhapsody of the Universe"
+theme = "york"
+timeZone = "Europe/Stockholm"
+hasCJKLanguage = true
+summaryLength = 120
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 4
+
+[params]
+  tagline = "苍宇遐思"
+  author = "starwave"
+  description = "Rhapsody of the Universe · 苍宇遐思 — notes on astronomy, life and travel."
+  albumsSection = "/相册-photos"
+  mathjax = "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[permalinks.page]
+  posts = "/:year/:month/:slug/"
+[permalinks.section]
+  posts = "/posts/"
+[permalinks.taxonomy]
+  categories = "/category/"
+  tags = "/tag/"
+[permalinks.term]
+  categories = "/category/:slug/"
+  tags = "/tag/:slug/"
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]
+  taxonomy = ["html"]
+  term = ["html"]
+
+[services.rss]
+  limit = 20
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [["$$", "$$"]]
+    inline = [["$", "$"]]
+[markup.highlight]
+  noClasses = false
+  lineNos = false
+
+[imaging]
+  resampleFilter = "Lanczos"
+  [imaging.jpeg]
+    quality = 80
+  [imaging.webp]
+    quality = 80
+
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 10
+[[menus.main]]
+  name = "推"
+  url = "https://twitter.com/chentao_yang"
+  weight = 20
+[[menus.main]]
+  name = "About"
+  pageRef = "/about-2"
+  weight = 30
+[[menus.main]]
+  name = "Albums"
+  identifier = "albums"
+  pageRef = "/相册-photos"
+  weight = 40
+[[menus.main]]
+  name = "脸"
+  url = "https://www.facebook.com/yangcht/"
+  weight = 50
+[[menus.main]]
+  name = "Archive"
+  pageRef = "/浏览存档-archive-2"
+  weight = 60
+[[menus.main]]
+  name = "Categories"
+  pageRef = "/categories-2"
+  weight = 70
+[[menus.main]]
+  name = "Comments"
+  pageRef = "/留言薄-your-message"
+  weight = 80
+[[menus.main]]
+  name = "Search"
+  pageRef = "/search"
+  weight = 90
+[[menus.main]]
+  name = "RSS"
+  url = "index.xml"
+  weight = 100

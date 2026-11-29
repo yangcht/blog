@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{ $pager := .Paginate (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{ partial "post-list.html" (dict "pages" $pager.Pages "ctx" .) }}
+{{ partial "pagination.html" $pager }}
+{{ end }}

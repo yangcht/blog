@@ -1,0 +1,9 @@
+<p class="post-meta">
+  <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "2006年1月2日" }}</time>
+  {{- with .GetTerms "categories" }}
+  <span class="sep">·</span>{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}
+  {{- end }}
+  {{- with .Params.wp_id }}{{ with index hugo.Data.comments (string .) }}
+  <span class="sep">·</span>{{ len . }} 条评论
+  {{- end }}{{ end }}
+</p>

@@ -1,0 +1,13 @@
+<li class="comment{{ if .c.owner }} by-owner{{ end }}" id="comment-{{ .c.id }}">
+  <div class="comment-body">
+    <p class="comment-meta">
+      <span class="comment-author">{{ .c.author }}</span>{{ if .c.owner }}<span class="owner-badge">博主</span>{{ end }}
+      <time datetime="{{ .c.date }}">{{ time.Format "2006-01-02 15:04" .c.date }}</time>
+    </p>
+    <div class="comment-content">{{ .c.content | safeHTML }}</div>
+  </div>
+  {{- $all := .all }}
+  {{- with where $all "parent" .c.id }}
+  <ol class="children">{{ range . }}{{ partial "comment.html" (dict "c" . "all" $all) }}{{ end }}</ol>
+  {{- end }}
+</li>
