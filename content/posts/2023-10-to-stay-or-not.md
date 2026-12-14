@@ -15,15 +15,15 @@ tags:
 wp_id: 40838
 ---
 
-It's but a house of cards, a 10 years of building that crumbles and fumbles its position upon the collapsing destiny and then is heard no more.
+It's a house of cards: 10 years of building that crumbles, fumbles its position in a collapsing destiny, and then is heard no more.
 
 We like to say, "life is short." Yet, it is long enough for me to get lost in the flaws of the trivial and the mundane.
 
-10 years of making. How many 10 years do we have? How many 10 years can we build upon? How many 10 years is trustworthy? How many 10 years are getting lost? How many 10 years do humans have? How many 10 years can light travel?
+10 years of making. How many 10 years do we have? How many 10 years can we build upon? How many 10 years are trustworthy? How many 10 years are getting lost? How many 10 years do humans have? How many 10 years can light travel?
 
-The only sentiment is the sentiment unabled; is the sentiment of powerless; is the sentiment to nothing but oneself.
+The only sentiment is the sentiment unabled; it is the sentiment of powerlessness; it is the sentiment of nothing but oneself.
 
-The only path is past; is the seen and the chosen; is the certainties within the possibilities; is what you are regretting and cherishing.
+The only path is past; it is the seen and the chosen; it is the certainties within the possibilities; it is what you are regretting and cherishing.
 
 Only time will tell.
 
