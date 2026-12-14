@@ -5,7 +5,7 @@
     {{- with .Parent }}<p class="page-eyebrow"><a href="{{ .RelPermalink }}">← {{ .Title }}</a></p>{{ end }}
     <h1 class="page-title">{{ .Title }}</h1>
     <p class="album-meta">
-      {{- with .Params.description }}{{ if not (in $.Title .) }}<span class="album-desc">{{ . }}</span>{{ end }}{{ end }}
+      {{- with .Description }}{{ if not (in $.Title .) }}<span class="album-desc">{{ . }}</span>{{ end }}{{ end }}
       <span>{{ len $photos }} 张照片 · {{ len $photos }} photos</span>
       <span>{{ .Date.Format "2006年1月" }}</span>
     </p>

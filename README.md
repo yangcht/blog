@@ -10,17 +10,24 @@ Pages and edited in the browser with [Pages CMS](https://pagescms.org/).
 
 ## Writing a post
 
-1. Go to <https://app.pagescms.org> and sign in with GitHub.
-   The first time, install the Pages CMS GitHub App for the `yangcht/blog` repository.
-2. Open **文章 Posts → Add an entry**. Fill in the title (the date defaults to now) and write.
-   Photos dragged into the editor are stored in `static/images/`.
-3. **Save.** About two minutes later the post is live. Progress is under the repository's **Actions** tab.
+1. Sign in to [Pages CMS](https://app.pagescms.org) with GitHub and open `yangcht/blog` on `main`.
+   If prompted, grant the Pages CMS app access to this repository.
+2. Choose **文章 Posts → New entry**. Enter a title, check the date and write in **正文 Body**.
+   The visual editor handles prose and photos. **Source** lets you write Markdown directly.
+3. Give **摘要 Summary** one or two sentences for the homepage, or leave it blank to use the opening
+   paragraph. Posts in **Poem** open with up to three lines. The first uploaded image in the body
+   supplies the thumbnail. Text-only posts work too.
+4. When ready, leave **草稿 Draft** off and choose **Create entry**. Use **Save** for later edits.
+   Each save commits to GitHub. Follow the [deployment](https://github.com/yangcht/blog/actions).
+
+**Private drafts** belong on your device. Draft is off by default. Turning it on keeps the post
+off the website, but the Markdown and uploaded images are still visible in the public repository.
+For a local preview, put an uncommitted Markdown file with `draft: true` in `content/posts/` and
+run `hugo server -D` from the repository root.
 
 Tips:
 
 - **URL:** leave it empty to use the title, or type something like `aurora-night` → `/2026/12/aurora-night/`.
-- **Draft:** tick it to keep a post off the site while you work on it.
-  The repository is public, so drafts can still be read on GitHub.
 - **Math:** write `$E=mc^2$` inline or `$$ … $$` on lines of their own; `\begin{equation} … \end{equation}`
   inside `$$` gets a number. Tick **Math** so formulas also render in the home-page excerpt.
   For formula-heavy posts, switch the editor to **Source** mode.
@@ -36,7 +43,11 @@ brew install hugo          # 0.170 or newer
 hugo server                # http://localhost:1313/blog/
 ```
 
-Search only works on the published site, because its index is built during deployment.
+The default design is Daylight Observatory. Run `HUGO_PARAMS_STYLE=journal hugo server -D`
+to preview Light Journal with local drafts. Both styles use the same content and URLs.
+To make Light Journal the default, set `style = "journal"` under `[params]` in `hugo.toml`.
+
+The Hugo preview omits the Pagefind search index, which is built during deployment.
 
 ## Address
 

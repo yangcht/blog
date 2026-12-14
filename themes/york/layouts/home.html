@@ -1,5 +1,57 @@
 {{ define "main" }}
 {{ $pager := .Paginate (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{ if eq $pager.PageNumber 1 }}
+{{ $observatory := eq site.Params.style "observatory" }}
+<header class="masthead" lang="en">
+  {{ if not $observatory }}<p class="byline">A journal by {{ site.Params.author }}</p>{{ end }}
+  <h1>{{ replace site.Title " of the " " <em>of the</em> " | safeHTML }}</h1>
+  <p>Notes on astronomy, life, and travel{{ if $observatory }} by {{ site.Params.author }}{{ end }}.</p>
+  {{ if $observatory }}
+  {{ partial "orion.html" . }}
+  {{ else }}
+  <div class="masthead-rule" aria-hidden="true">
+    <svg viewBox="0 0 64 32" width="64" height="32" fill="none" stroke="currentColor">
+      <g transform="rotate(-23 32 16)">
+        <circle cx="32" cy="16" r="10"/>
+        <path d="M22.5 13C7 14 9 20 32 20S57 14 41.5 13"/>
+      </g>
+      <path d="M9 5v6M6 8h6M54 23h3m-1.5-1.5v3"/>
+    </svg>
+  </div>
+  {{ end }}
+</header>
+<div class="journal">
+  <section>
+    <div class="section-heading">
+      <h2>Latest posts</h2>
+      {{ with site.GetPage "/浏览存档-archive-2" }}<a href="{{ .RelPermalink }}">Archive →</a>{{ end }}
+    </div>
+    {{ partial "post-list.html" (dict "pages" $pager.Pages "ctx" . "feature" $observatory) }}
+    {{ partial "pagination.html" $pager }}
+  </section>
+  {{ with site.GetPage site.Params.albumsSection }}
+  <aside>
+    <div class="section-heading">
+      <h2>Photo albums</h2>
+      <a href="{{ .RelPermalink }}">View all →</a>
+    </div>
+    <ul class="album-cards">
+      {{ $features := slice
+          (dict "album" "在冒纳凯阿mauna-kea" "image" "sma02.jpg")
+          (dict "album" "在冰岛-iceland" "image" "QVRG8684.jpg")
+          (dict "album" "paris" "image" "img_1036.jpg") }}
+      {{ range $feature := $features }}
+        {{ with site.GetPage (printf "%s/%s" site.Params.albumsSection $feature.album) }}
+          {{ partial "album-card.html" (dict "album" . "image" $feature.image "loading" "lazy") }}
+        {{ end }}
+      {{ end }}
+    </ul>
+  </aside>
+  {{ end }}
+</div>
+{{ else }}
+<header class="page-header"><h1 class="page-title">Posts · 文章</h1></header>
 {{ partial "post-list.html" (dict "pages" $pager.Pages "ctx" .) }}
 {{ partial "pagination.html" $pager }}
+{{ end }}
 {{ end }}

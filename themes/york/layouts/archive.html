@@ -4,12 +4,16 @@
   <div class="archive">
     {{ $posts := (where site.RegularPages "Section" "posts").ByDate.Reverse }}
     <p class="archive-total">共 {{ len $posts }} 篇文章 · {{ len $posts }} posts</p>
-    {{ range $posts.GroupByDate "2006" }}
-    <section class="archive-year">
-      <h2>{{ .Key }} <span class="count">{{ len .Pages }}</span></h2>
+    {{ $years := $posts.GroupByDate "2006" }}
+    <nav id="years" aria-label="按年份浏览 · Browse by year">
+      {{ range $years }}<a href="#year-{{ .Key }}">{{ .Key }}</a>{{ end }}
+    </nav>
+    {{ range $years }}
+    <section class="archive-year" id="year-{{ .Key }}">
+      <h2>{{ .Key }} <span class="count">{{ len .Pages }}</span><a href="#years" aria-label="返回年份 · Back to years">↑</a></h2>
       <ul class="post-index">
         {{ range .Pages }}
-        <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01-02" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with index hugo.Data.comments (string .Params.wp_id) }}<span class="count">{{ len . }}</span>{{ end }}</li>
+        <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01-02" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with index hugo.Data.comments (string .Params.wp_id) }}<span class="count" title="评论 · Comments">{{ len . }}</span>{{ end }}</li>
         {{ end }}
       </ul>
     </section>

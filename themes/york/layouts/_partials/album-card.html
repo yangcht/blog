@@ -1,0 +1,24 @@
+{{- $album := .album }}
+<li class="album-card">
+  <a class="album-card-link" href="{{ $album.RelPermalink }}">
+    <span class="album-card-cover">
+    {{- with $album.Resources.GetMatch (default $album.Params.cover .image) }}
+      {{- $c := .Fill (cond (isset $ "image") "900x440 Center webp q80" "900x620 Center webp q76") }}
+      <img src="{{ $c.RelPermalink }}" width="{{ $c.Width }}" height="{{ $c.Height }}" alt="{{ $album.Title }}" loading="{{ $.loading }}" decoding="async">
+    {{- end }}
+    </span>
+    <span class="album-card-text">
+      {{- if .image }}
+      {{- $names := split $album.Title " @" }}
+      <span class="album-card-title">{{ if eq (len $names) 2 }}{{ index $names 1 }} <small>{{ index $names 0 }}</small>{{ else }}{{ $album.Title }}{{ end }}</span>
+      <span class="album-card-meta">{{ len $album.Params.photos }} 张照片</span>
+      {{- else }}
+      <span class="album-card-title">{{ $album.Title }}</span>
+      {{- with $album.Description }}{{ if not (in $album.Title .) }}
+      <span class="album-card-desc">{{ . }}</span>
+      {{- end }}{{ end }}
+      <span class="album-card-meta">{{ len $album.Params.photos }} 张照片 · {{ $album.Date.Year }}</span>
+      {{- end }}
+    </span>
+  </a>
+</li>

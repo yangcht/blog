@@ -1,13 +1,27 @@
 <div class="post-list">
-  {{- range .pages }}
+  {{- range $index, $post := .pages }}
   {{- if .Params.math }}{{ $.ctx.Store.Set "hasMath" true }}{{ end }}
   <article class="post-summary">
-    <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-    {{ partial "post-meta.html" . }}
-    <div class="post-excerpt">{{ partial "fixurls.html" .Summary }}</div>
-    {{- if .Truncated }}
-    <a class="read-more" href="{{ .RelPermalink }}">继续阅读 · Read more →</a>
+    {{- range findRESubmatch `<img [^>]*src="(/(?:wp-content/uploads|images)/[^"]+)"` .Content 1 }}
+      {{- $src := index . 1 }}
+      {{- $size := cond (and $.feature (eq $index 0)) "-768x768" "-300x300" }}
+      {{- $thumb := replaceRE `(\.[^.]+)$` (print $size "$1") $src }}
+      {{- if fileExists (printf "static%s" $thumb) }}{{ $src = $thumb }}{{ end }}
+      <a class="post-thumb" href="{{ $post.RelPermalink }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ strings.TrimPrefix "/" $src | relURL }}" width="300" height="300" loading="lazy" alt="">
+      </a>
     {{- end }}
+    <div class="summary-text">
+      {{ partial "post-meta.html" . }}
+      <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      {{- $excerpt := .Summary | plainify | htmlUnescape | strings.TrimSpace }}
+      {{- $verse := and (not .Params.summary) (in .Params.categories "Poem") }}
+      {{- if not .Params.summary }}
+        {{- $limit := cond $verse 3 1 }}
+        {{- $excerpt = delimit (first $limit (split $excerpt "\n")) "\n" | string }}
+      {{- end }}
+      <p class="post-excerpt{{ if $verse }} verse{{ end }}">{{ $excerpt }}</p>
+    </div>
   </article>
   {{- end }}
 </div>

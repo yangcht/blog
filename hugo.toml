@@ -13,6 +13,7 @@ enableRobotsTXT = true
   pagerSize = 4
 
 [params]
+  style = "observatory" # observatory or journal
   tagline = "苍宇遐思"
   author = "starwave"
   description = "Rhapsody of the Universe · 苍宇遐思 — notes on astronomy, life and travel."
@@ -67,12 +68,13 @@ enableRobotsTXT = true
   weight = 10
 [[menus.main]]
   name = "推"
+  title = "Twitter"
   url = "https://twitter.com/chentao_yang"
-  weight = 20
+  weight = 110
 [[menus.main]]
   name = "About"
   pageRef = "/about-2"
-  weight = 30
+  weight = 85
 [[menus.main]]
   name = "Albums"
   identifier = "albums"
@@ -80,16 +82,17 @@ enableRobotsTXT = true
   weight = 40
 [[menus.main]]
   name = "脸"
+  title = "Facebook"
   url = "https://www.facebook.com/yangcht/"
-  weight = 50
+  weight = 120
 [[menus.main]]
   name = "Archive"
   pageRef = "/浏览存档-archive-2"
-  weight = 60
+  weight = 20
 [[menus.main]]
   name = "Categories"
   pageRef = "/categories-2"
-  weight = 70
+  weight = 30
 [[menus.main]]
   name = "Comments"
   pageRef = "/留言薄-your-message"

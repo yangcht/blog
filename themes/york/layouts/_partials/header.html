@@ -1,29 +1,45 @@
+{{- define "search-icon" -}}
+<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></svg>
+{{- end -}}
 <header class="site-header">
-  <div class="brand">
-    <a class="site-title" href="{{ "" | relURL }}">{{ site.Title }}</a>
-    <span class="site-tagline">{{ site.Params.tagline }}</span>
+  <div class="header-inner">
+    <a class="brand" href="{{ "" | relURL }}" aria-label="{{ site.Params.tagline }} · {{ site.Title }}">
+      <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="currentColor">
+        <circle cx="24" cy="24" r="15.5" stroke="currentColor" fill="none"/>
+        <ellipse cx="24" cy="24" rx="25" ry="7" transform="rotate(-32 24 24)" stroke="currentColor" fill="none"/>
+        <path d="M24 5c1.3 16 2.4 17.4 15 19-12.6 1.6-13.7 3-15 19-1.3-16-2.4-17.4-15-19C21.6 22.4 22.7 21 24 5Z"/>
+        <circle cx="38" cy="10" r="3" fill="var(--accent)"/>
+      </svg>
+      {{ site.Params.tagline }}
+    </a>
+    <a class="quick-search" href="{{ "search/" | relURL }}" aria-label="搜索 · Search">{{ template "search-icon" }}</a>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="菜单 · Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-menu" aria-label="主菜单 · Main menu">
+      <ul class="menu">
+        {{- range site.Menus.main }}
+        {{- $url := .URL }}
+        {{- if not (or (hasPrefix $url "http") (hasPrefix $url "/")) }}{{ $url = $url | relURL }}{{ end }}
+        <li{{ if hasPrefix $url "http" }} class="social"{{ else if eq .Name "Search" }} class="search-link"{{ end }}>
+          <a href="{{ $url }}"{{ if hasPrefix $url "http" }} rel="me noopener"{{ end }}{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>
+            {{- if eq .Name "Search" }}
+            {{ template "search-icon" }}
+            {{- else if eq .Name "RSS" }}
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="5" cy="19" r="1.5" fill="currentColor"/><path d="M3 11a10 10 0 0 1 10 10M3 4a17 17 0 0 1 17 17"/></svg>
+            {{- end }}
+            <span>{{ .Name }}</span>
+          </a>
+          {{- if eq .Identifier "albums" }}{{ with site.GetPage site.Params.albumsSection }}
+          <ul class="submenu">
+            {{- range .Pages.ByWeight }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+            {{- end }}
+          </ul>
+          {{- end }}{{ end }}
+        </li>
+        {{- end }}
+      </ul>
+    </nav>
   </div>
-  <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="打开菜单 · Open menu">
-    <span></span><span></span><span></span>
-  </button>
-  <nav id="site-menu" class="menu-overlay" aria-label="主菜单 · Main menu">
-    <button class="menu-close" type="button" aria-label="关闭菜单 · Close menu">&times;</button>
-    <ul class="menu">
-      {{- $current := . }}
-      {{- range site.Menus.main }}
-      {{- $url := .URL }}
-      {{- if not (or (hasPrefix $url "http") (hasPrefix $url "/")) }}{{ $url = $url | relURL }}{{ end }}
-      <li{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} class="current"{{ end }}>
-        <a href="{{ $url }}"{{ if hasPrefix $url "http" }} rel="me noopener"{{ end }}>{{ .Name }}</a>
-        {{- if eq .Identifier "albums" }}{{ with site.GetPage site.Params.albumsSection }}
-        <ul class="submenu">
-          {{- range .Pages.ByWeight }}
-          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-          {{- end }}
-        </ul>
-        {{- end }}{{ end }}
-      </li>
-      {{- end }}
-    </ul>
-  </nav>
 </header>

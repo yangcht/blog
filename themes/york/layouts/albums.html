@@ -2,29 +2,12 @@
 {{- $albums := .Pages.ByWeight }}
 {{- $total := 0 }}{{ range $albums }}{{ $total = add $total (len .Params.photos) }}{{ end }}
 <header class="page-header albums-header">
-  <p class="page-eyebrow">相册 · Albums</p>
   <h1 class="page-title">{{ .Title }}</h1>
   <p class="albums-summary">{{ len $albums }} 个相册，{{ $total }} 张照片 · {{ len $albums }} albums, {{ $total }} photos</p>
 </header>
 <ul class="album-cards">
   {{- range $i, $album := $albums }}
-  <li class="album-card">
-    <a class="album-card-link" href="{{ $album.RelPermalink }}">
-      <span class="album-card-cover">
-      {{- with $album.Resources.GetMatch $album.Params.cover }}
-        {{- $c := .Fill "900x620 Center webp q76" }}
-        <img src="{{ $c.RelPermalink }}" width="{{ $c.Width }}" height="{{ $c.Height }}" alt="{{ $album.Title }}" loading="{{ cond (lt $i 3) "eager" "lazy" }}" decoding="async">
-      {{- end }}
-      </span>
-      <span class="album-card-text">
-        <span class="album-card-title">{{ $album.Title }}</span>
-        {{- with $album.Params.description }}{{ if not (in $album.Title .) }}
-        <span class="album-card-desc">{{ . }}</span>
-        {{- end }}{{ end }}
-        <span class="album-card-meta">{{ len $album.Params.photos }} 张照片 · {{ $album.Date.Year }}</span>
-      </span>
-    </a>
-  </li>
+  {{ partial "album-card.html" (dict "album" $album "loading" (cond (lt $i 3) "eager" "lazy")) }}
   {{- end }}
 </ul>
 {{ end }}

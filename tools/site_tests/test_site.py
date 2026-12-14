@@ -50,6 +50,21 @@ def test_home_lists_four_newest_posts(built):
     assert soup.select_one("nav.pagination a[rel=next]")
 
 
+def test_home_features_link_to_existing_albums_and_posts(built):
+    home = page(built, "/")
+    assert home.select_one(".masthead h1").get_text() == "Rhapsody of the Universe"
+    assert not home.select(".masthead img")
+    albums = {a["href"] for a in page(built, "相册-photos").select(".album-card-link")}
+    featured = {a["href"] for a in home.select(".album-card-link")}
+    assert len(featured) == 3 and featured <= albums
+    assert len(home.select(".album-card-link img")) == 3
+    for thumb in home.select(".post-thumb"):
+        assert thumb["href"] == thumb.find_parent("article").select_one("h2 a")["href"]
+    older = page(built, "page/2")
+    assert not older.select(".masthead, .album-card")
+    assert older.select_one(".post-summary")
+
+
 def test_old_urls_exist(built):
     for path in ("2012/05/the-frourier-transform-of-a-sinc-function", "2014/03/寻找时间旅行者",
                  "about-2", "留言薄-your-message", "category/未分类", "tag/cold-dust"):
@@ -106,6 +121,15 @@ def test_category_page_keeps_old_address(built):
 def test_archive_lists_every_post(built):
     soup = page(built, "浏览存档-archive-2")
     assert len(soup.select("main .archive li a")) == 143
+
+
+def test_archive_links_to_each_year(built):
+    archive = page(built, "浏览存档-archive-2")
+    links = archive.select("#years a")
+    assert links
+    assert [a["href"] for a in links] == ["#" + s["id"] for s in archive.select(".archive-year")]
+    for link in links:
+        assert link["href"] == "#year-" + link.get_text(strip=True)
 
 
 def test_menu_has_albums_and_old_entries(built):

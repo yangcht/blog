@@ -1,9 +1,11 @@
 <footer class="site-footer">
-  <p>© 2007–{{ now.Year }} {{ site.Params.author }} · {{ site.Title }} · {{ site.Params.tagline }}</p>
-  <p>
-    <a href="{{ "index.xml" | relURL }}">RSS</a> ·
-    {{ with site.GetPage "/浏览存档-archive-2" }}<a href="{{ .RelPermalink }}">Archive</a> ·{{ end }}
-    <a href="{{ "search/" | relURL }}">Search</a> ·
-    Built with <a href="https://gohugo.io/">Hugo</a>
-  </p>
+  <p>© 2007–{{ now.Year }} {{ site.Params.author }} · Built with <a href="https://gohugo.io/">Hugo</a></p>
+  <nav aria-label="页脚 · Footer">
+    {{ with site.GetPage "/浏览存档-archive-2" }}<a href="{{ .RelPermalink }}">Archive</a>{{ end }}
+    <a href="{{ "search/" | relURL }}">Search</a>
+    <a href="{{ "index.xml" | relURL }}">RSS</a>
+    {{ range site.Menus.main }}{{ if hasPrefix .URL "http" }}
+    <a href="{{ .URL }}" rel="me noopener">{{ .Title }}</a>
+    {{ end }}{{ end }}
+  </nav>
 </footer>
